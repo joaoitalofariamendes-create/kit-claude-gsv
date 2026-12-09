@@ -64,9 +64,9 @@ if (-not $py) { Write-Host '!! Python 3.10+ não encontrado. Instale em python.o
 Write-Host "Python: $py"
 
 if (-not $SemProgramas) {
-    Passo 'Bibliotecas Python (planilhas, PDF, PowerPoint, Excel, grafo de código)'
-    & $py -m pip install --disable-pip-version-check --upgrade openpyxl pandas pdfplumber pypdf pypdfium2 pillow pywin32 python-pptx graphifyy | Out-Host
-    & $py -c "import openpyxl, pandas, pdfplumber, pypdf, pypdfium2, PIL, win32com.client, pptx, graphify; print('bibliotecas OK')"
+    Passo 'Bibliotecas Python (planilhas, PDF, PDF em texto, PowerPoint, Excel, grafo de código)'
+    & $py -m pip install --disable-pip-version-check --upgrade openpyxl pandas pdfplumber pypdf pypdfium2 pillow pywin32 python-pptx graphifyy pymupdf pymupdf4llm | Out-Host
+    & $py -c "import openpyxl, pandas, pdfplumber, pypdf, pypdfium2, PIL, win32com.client, pptx, graphify, pymupdf, pymupdf4llm; print('bibliotecas OK')"
     if ($LASTEXITCODE -ne 0) { Aviso 'alguma biblioteca Python não importou (veja a mensagem acima)' }
 
     Passo 'Claude Code no terminal'
@@ -108,7 +108,7 @@ Copy-Item (Join-Path $Kit 'commands\*.md') (Join-Path $Claude 'commands') -Force
 Write-Host "$($skills.Count) skills, $(@(Get-ChildItem (Join-Path $Kit 'agents') -Filter *.md).Count) agentes, caveman"
 
 # 3) CLAUDE.md (caveman + RTK + regras) e hook do RTK no settings.json
-Passo 'Economia de uso: caveman + RTK'
+Passo 'Economia de uso: caveman + RTK + PDF em texto'
 & $py -X utf8 (Join-Path $Kit 'tools\mesclar_config.py') $Claude $Kit
 if ($LASTEXITCODE -ne 0) { Aviso 'falha ao mesclar CLAUDE.md/settings.json' }
 
@@ -149,6 +149,7 @@ Passo 'Conferência'
 $ok = @(Get-ChildItem (Join-Path $Claude 'skills') -Directory | Where-Object { Test-Path (Join-Path $_.FullName 'SKILL.md') }).Count
 Write-Host "skills com SKILL.md em $Claude\skills: $ok"
 if (Select-String -Path (Join-Path $Claude 'CLAUDE.md') -Pattern 'kit-claude-gsv:inicio' -Quiet) { Write-Host 'CLAUDE.md com bloco do kit: OK' } else { Aviso 'CLAUDE.md sem o bloco do kit' }
+if (Select-String -Path (Join-Path $Claude 'settings.json') -Pattern 'pdf_md.py' -Quiet -ErrorAction SilentlyContinue) { Write-Host 'hook do PDF (pdf-md): OK' } else { Aviso 'hook do PDF (pdf-md) não ligado: PDF será lido sem conversão' }
 if (-not $SemProgramas) {
     foreach ($c in 'git', 'gh', 'node', 'uv', 'ffmpeg', 'java', 'rtk', 'claude') {
         if (Get-Command $c -ErrorAction SilentlyContinue) { Write-Host "$c`: OK" } else { Aviso "$c não encontrado" }

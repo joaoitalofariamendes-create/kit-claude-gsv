@@ -25,7 +25,8 @@ Quando terminar, feche e abra o Claude Code. Para aprender a usar, pergunte: **"
    `powershell -NoProfile -ExecutionPolicy Bypass -File "$HOME\kit-claude-gsv\instalar.ps1"`
    Ele instala o que faltar (Git, GitHub CLI, Python 3.12 e bibliotecas, Node, uv, FFmpeg, Java, RTK, Claude Code), copia
    skills, agentes e o comando `/caveman` para `~/.claude`, grava o bloco do kit no `~/.claude/CLAUDE.md` (o resto do
-   arquivo fica igual), põe o hook do RTK no `settings.json` (com cópia antes), instala os plugins e configura REA e editonny.
+   arquivo fica igual), põe os hooks do RTK e do PDF (pdf-md) no `settings.json` (com cópia antes), instala os plugins e
+   configura REA e editonny.
    Pode rodar de novo: só instala o que falta.
 2. Se o winget pedir permissão de administrador ou um programa não instalar, explique ao usuário em uma frase o que fazer
    e rode o script de novo. Não contorne aviso de segurança.
@@ -43,8 +44,8 @@ Quando terminar, feche e abra o Claude Code. Para aprender a usar, pergunte: **"
   security-and-hardening, git-workflow-and-versioning, context-engineering, untangle-codebase, graphify, find-skills,
   ocr-document-processing-skill, reverse-engineer-anything, reverse-api-engineer, craft-anything; editonny (vídeo, baixado
   da fonte oficial).
-- **Economia de uso**: caveman (nível ultra, sempre ativo), RTK (hook que encurta a saída de comandos), `/passa` e `/pega`
-  (passar tarefa entre duas contas).
+- **Economia de uso**: caveman (nível ultra, sempre ativo), RTK (hook que encurta a saída de comandos), pdf-md (hook que
+  troca a leitura do PDF pelo texto convertido: PDF longo gasta bem menos), `/passa` e `/pega` (passar tarefa entre duas contas).
 - **Agentes**: Code Reviewer, Minimal Change Engineer, Data Engineer, Frontend Developer, PDF Engine Architect,
   Mobile App Builder, Voice AI Integration Engineer, Data Visualization Engineer, Senior Project Manager, Reality Checker,
   Executive Summary Generator, Financial Analyst, Document Generator, Civil Engineer.

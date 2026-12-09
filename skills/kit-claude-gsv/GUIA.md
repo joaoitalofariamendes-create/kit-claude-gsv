@@ -29,6 +29,8 @@ Precisa do Google Drive da GSV aberto no computador. Exemplos do que pedir:
   menos. Quer explicação completa? Diga "explica normal" ou "normal mode". Para voltar: `/caveman ultra`.
   Mais legível, gastando um pouco mais: `/caveman full` ou `/caveman lite`.
 - **RTK**: encurta sozinho o que os comandos mostram. Não precisa fazer nada.
+- **PDF em texto (pdf-md)**: quando o Claude abre um PDF, ele lê o texto convertido em vez do PDF. Livro de BM, PQ
+  ou memorial grande gasta bem menos. Automático. Se ele precisar ver foto, carimbo ou assinatura, olha a página como imagem.
 - **Trocou de assunto? Digite `/clear`**: começa conversa nova, sem carregar a anterior. É o que mais economiza.
 - **Tarefa simples**: `/model sonnet` gasta menos. Tarefa difícil: `/model opus`.
 - **Duas contas do Claude na mesma pasta**: `/passa` deixa a tarefa para a outra conta e `/pega` a retoma.

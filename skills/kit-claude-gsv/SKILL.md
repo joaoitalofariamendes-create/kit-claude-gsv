@@ -1,6 +1,6 @@
 ---
 name: kit-claude-gsv
-description: Atualizar, conferir e explicar o Kit Claude GSV (skills, plugins, agentes, caveman e RTK que vieram do repositório do João). Use quando o usuário disser "/kit-claude-gsv", "atualiza o kit", "o kit está funcionando?", "como eu uso o kit", "o que eu tenho instalado", "me ensina a usar" ou quando uma skill da GSV não achar uma pasta do Drive.
+description: Atualizar, conferir e explicar o Kit Claude GSV (skills, plugins, agentes, caveman, RTK e pdf-md que vieram do repositório do João). Use quando o usuário disser "/kit-claude-gsv", "atualiza o kit", "o kit está funcionando?", "como eu uso o kit", "o que eu tenho instalado", "me ensina a usar" ou quando uma skill da GSV não achar uma pasta do Drive.
 ---
 
 # Kit Claude GSV
