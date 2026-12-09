@@ -1,0 +1,355 @@
+{
+ "romaneio": "s-n",
+ "romaneio_txt": "sem romaneio (NF-e 1.038 CCLM)",
+ "prt_txt": "PRT_5066 - SERVIÇOS DE MANUTENÇÃO ETEO",
+ "data_rom": "NF de compra de 01/12/2026",
+ "itens": [
+  {
+   "ref": "P1",
+   "cod_nf": "2234",
+   "desc": "MB SUBMERSIVEL L- 400 TRI 380V",
+   "ncm": "84137010",
+   "cfop": "6102",
+   "un_nf": "UN",
+   "qtd_nf": 2,
+   "preco_nf": 12029.22,
+   "nfe": "1038",
+   "item_rom": 1,
+   "item_rom_pq": "-",
+   "desc_rom": "MB SUBMERSIVEL L- 400 TRI 380V",
+   "qtd_rom": 2,
+   "un_rom": "UN",
+   "un_prt": "un",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.603125
+   },
+   "obs": "PRT-5066 R.1: 6.1 (LF-GSV-5066-26 R1, item 1.2 'Materiais e produtos para manutenção da ETEO', 1 UN × R$ 195.792,45 = NF 1.038 inteira × 1,25 × 1,2825). Custo NF × 1,603125 (fator da LF)",
+   "obs_rom": "Sem romaneio: linha da NF-e 1.038 (CCLM). Fatura no 6.1 (LF-5066 R1 item 1.2)."
+  },
+  {
+   "ref": "P2",
+   "cod_nf": "2374",
+   "desc": "BOMBA CENTRIFUGA RB-4",
+   "ncm": "84137090",
+   "cfop": "6102",
+   "un_nf": "UN",
+   "qtd_nf": 1,
+   "preco_nf": 4976.1,
+   "nfe": "1038",
+   "item_rom": 2,
+   "item_rom_pq": "-",
+   "desc_rom": "BOMBA CENTRIFUGA RB-4",
+   "qtd_rom": 1,
+   "un_rom": "UN",
+   "un_prt": "un",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.603125
+   },
+   "obs": "PRT-5066 R.1: 6.1 (LF-GSV-5066-26 R1, item 1.2 'Materiais e produtos para manutenção da ETEO', 1 UN × R$ 195.792,45 = NF 1.038 inteira × 1,25 × 1,2825). Custo NF × 1,603125 (fator da LF)",
+   "obs_rom": "Sem romaneio: linha da NF-e 1.038 (CCLM). Fatura no 6.1 (LF-5066 R1 item 1.2)."
+  },
+  {
+   "ref": "P3",
+   "cod_nf": "2375",
+   "desc": "CHAVE DE NIVEL MOD.140",
+   "ncm": "90261029",
+   "cfop": "6102",
+   "un_nf": "UN",
+   "qtd_nf": 6,
+   "preco_nf": 915.35,
+   "nfe": "1038",
+   "item_rom": 3,
+   "item_rom_pq": "-",
+   "desc_rom": "CHAVE DE NIVEL MOD.140",
+   "qtd_rom": 6,
+   "un_rom": "UN",
+   "un_prt": "un",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.603125
+   },
+   "obs": "PRT-5066 R.1: 6.1 (LF-GSV-5066-26 R1, item 1.2 'Materiais e produtos para manutenção da ETEO', 1 UN × R$ 195.792,45 = NF 1.038 inteira × 1,25 × 1,2825). Custo NF × 1,603125 (fator da LF)",
+   "obs_rom": "Sem romaneio: linha da NF-e 1.038 (CCLM). Fatura no 6.1 (LF-5066 R1 item 1.2)."
+  },
+  {
+   "ref": "P4",
+   "cod_nf": "282",
+   "desc": "SENSOR DE NIVEL ICOS - MONTAGEM LATERAL LA26M-40",
+   "ncm": "90261029",
+   "cfop": "6102",
+   "un_nf": "PC",
+   "qtd_nf": 10,
+   "preco_nf": 150.0,
+   "nfe": "1038",
+   "item_rom": 4,
+   "item_rom_pq": "-",
+   "desc_rom": "SENSOR DE NIVEL ICOS - MONTAGEM LATERAL LA26M-40",
+   "qtd_rom": 10,
+   "un_rom": "PÇ",
+   "un_prt": "pç",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.603125
+   },
+   "obs": "PRT-5066 R.1: 6.1 (LF-GSV-5066-26 R1, item 1.2 'Materiais e produtos para manutenção da ETEO', 1 UN × R$ 195.792,45 = NF 1.038 inteira × 1,25 × 1,2825). Custo NF × 1,603125 (fator da LF)",
+   "obs_rom": "Sem romaneio: linha da NF-e 1.038 (CCLM). Fatura no 6.1 (LF-5066 R1 item 1.2)."
+  },
+  {
+   "ref": "P5",
+   "cod_nf": "43",
+   "desc": "MATERIAL HIDRAULICO DIVERSOS",
+   "ncm": "56049090",
+   "cfop": "6102",
+   "un_nf": "UN",
+   "qtd_nf": 1,
+   "preco_nf": 4500.0,
+   "nfe": "1038",
+   "item_rom": 5,
+   "item_rom_pq": "-",
+   "desc_rom": "MATERIAL HIDRAULICO DIVERSOS",
+   "qtd_rom": 1,
+   "un_rom": "UN",
+   "un_prt": "un",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.603125
+   },
+   "obs": "PRT-5066 R.1: 6.1 (LF-GSV-5066-26 R1, item 1.2 'Materiais e produtos para manutenção da ETEO', 1 UN × R$ 195.792,45 = NF 1.038 inteira × 1,25 × 1,2825). Custo NF × 1,603125 (fator da LF)",
+   "obs_rom": "Sem romaneio: linha da NF-e 1.038 (CCLM). Fatura no 6.1 (LF-5066 R1 item 1.2)."
+  },
+  {
+   "ref": "P6",
+   "cod_nf": "7",
+   "desc": "BOMBA DOSADORA 20 L/H",
+   "ncm": "84135090",
+   "cfop": "6102",
+   "un_nf": "UN",
+   "qtd_nf": 3,
+   "preco_nf": 2446.2,
+   "nfe": "1038",
+   "item_rom": 6,
+   "item_rom_pq": "-",
+   "desc_rom": "BOMBA DOSADORA 20 L/H",
+   "qtd_rom": 3,
+   "un_rom": "UN",
+   "un_prt": "un",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.603125
+   },
+   "obs": "PRT-5066 R.1: 6.1 (LF-GSV-5066-26 R1, item 1.2 'Materiais e produtos para manutenção da ETEO', 1 UN × R$ 195.792,45 = NF 1.038 inteira × 1,25 × 1,2825). Custo NF × 1,603125 (fator da LF)",
+   "obs_rom": "Sem romaneio: linha da NF-e 1.038 (CCLM). Fatura no 6.1 (LF-5066 R1 item 1.2)."
+  },
+  {
+   "ref": "P7",
+   "cod_nf": "2377",
+   "desc": "BOMBA DOSADORA 50 L/H",
+   "ncm": "84135090",
+   "cfop": "6102",
+   "un_nf": "UN",
+   "qtd_nf": 2,
+   "preco_nf": 13462.2,
+   "nfe": "1038",
+   "item_rom": 7,
+   "item_rom_pq": "-",
+   "desc_rom": "BOMBA DOSADORA 50 L/H",
+   "qtd_rom": 2,
+   "un_rom": "UN",
+   "un_prt": "un",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.603125
+   },
+   "obs": "PRT-5066 R.1: 6.1 (LF-GSV-5066-26 R1, item 1.2 'Materiais e produtos para manutenção da ETEO', 1 UN × R$ 195.792,45 = NF 1.038 inteira × 1,25 × 1,2825). Custo NF × 1,603125 (fator da LF)",
+   "obs_rom": "Sem romaneio: linha da NF-e 1.038 (CCLM). Fatura no 6.1 (LF-5066 R1 item 1.2)."
+  },
+  {
+   "ref": "P8",
+   "cod_nf": "26",
+   "desc": "MANGUEIRA 4X6 PEBD NATURAL FLEXIVEL",
+   "ncm": "39173100",
+   "cfop": "6102",
+   "un_nf": "MT",
+   "qtd_nf": 250,
+   "preco_nf": 3.92,
+   "nfe": "1038",
+   "item_rom": 8,
+   "item_rom_pq": "-",
+   "desc_rom": "MANGUEIRA 4X6 PEBD NATURAL FLEXIVEL",
+   "qtd_rom": 250,
+   "un_rom": "M",
+   "un_prt": "m",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.603125
+   },
+   "obs": "PRT-5066 R.1: 6.1 (LF-GSV-5066-26 R1, item 1.2 'Materiais e produtos para manutenção da ETEO', 1 UN × R$ 195.792,45 = NF 1.038 inteira × 1,25 × 1,2825). Custo NF × 1,603125 (fator da LF)",
+   "obs_rom": "Sem romaneio: linha da NF-e 1.038 (CCLM). Fatura no 6.1 (LF-5066 R1 item 1.2)."
+  },
+  {
+   "ref": "P9",
+   "cod_nf": "3",
+   "desc": "PAC (10S) - POLICLORETO DE ALUMINIO 18%",
+   "ncm": "28274921",
+   "cfop": "6102",
+   "un_nf": "KG",
+   "qtd_nf": 900,
+   "preco_nf": 15.99,
+   "nfe": "1038",
+   "item_rom": 9,
+   "item_rom_pq": "-",
+   "desc_rom": "PAC (10S) - POLICLORETO DE ALUMINIO 18%",
+   "qtd_rom": 900,
+   "un_rom": "KG",
+   "un_prt": "kg",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.603125
+   },
+   "obs": "PRT-5066 R.1: 6.1 (LF-GSV-5066-26 R1, item 1.2 'Materiais e produtos para manutenção da ETEO', 1 UN × R$ 195.792,45 = NF 1.038 inteira × 1,25 × 1,2825). Custo NF × 1,603125 (fator da LF)",
+   "obs_rom": "Sem romaneio: linha da NF-e 1.038 (CCLM). Fatura no 6.1 (LF-5066 R1 item 1.2)."
+  },
+  {
+   "ref": "P10",
+   "cod_nf": "82",
+   "desc": "BARRILHA - CARBONATO DE SODIO",
+   "ncm": "28362010",
+   "cfop": "6102",
+   "un_nf": "KG",
+   "qtd_nf": 750,
+   "preco_nf": 29.85,
+   "nfe": "1038",
+   "item_rom": 10,
+   "item_rom_pq": "-",
+   "desc_rom": "BARRILHA - CARBONATO DE SODIO",
+   "qtd_rom": 750,
+   "un_rom": "KG",
+   "un_prt": "kg",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.603125
+   },
+   "obs": "PRT-5066 R.1: 6.1 (LF-GSV-5066-26 R1, item 1.2 'Materiais e produtos para manutenção da ETEO', 1 UN × R$ 195.792,45 = NF 1.038 inteira × 1,25 × 1,2825). Custo NF × 1,603125 (fator da LF)",
+   "obs_rom": "Sem romaneio: linha da NF-e 1.038 (CCLM). Fatura no 6.1 (LF-5066 R1 item 1.2)."
+  },
+  {
+   "ref": "P11",
+   "cod_nf": "9",
+   "desc": "POLIMERO",
+   "ncm": "39069019",
+   "cfop": "6102",
+   "un_nf": "KG",
+   "qtd_nf": 80,
+   "preco_nf": 83.72,
+   "nfe": "1038",
+   "item_rom": 11,
+   "item_rom_pq": "-",
+   "desc_rom": "POLIMERO",
+   "qtd_rom": 80,
+   "un_rom": "KG",
+   "un_prt": "kg",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.603125
+   },
+   "obs": "PRT-5066 R.1: 6.1 (LF-GSV-5066-26 R1, item 1.2 'Materiais e produtos para manutenção da ETEO', 1 UN × R$ 195.792,45 = NF 1.038 inteira × 1,25 × 1,2825). Custo NF × 1,603125 (fator da LF)",
+   "obs_rom": "Sem romaneio: linha da NF-e 1.038 (CCLM). Fatura no 6.1 (LF-5066 R1 item 1.2)."
+  },
+  {
+   "ref": "P12",
+   "cod_nf": "8",
+   "desc": "CLORO GRANULADO",
+   "ncm": "28011000",
+   "cfop": "6102",
+   "un_nf": "KG",
+   "qtd_nf": 60,
+   "preco_nf": 48.1,
+   "nfe": "1038",
+   "item_rom": 12,
+   "item_rom_pq": "-",
+   "desc_rom": "CLORO GRANULADO",
+   "qtd_rom": 60,
+   "un_rom": "KG",
+   "un_prt": "kg",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.603125
+   },
+   "obs": "PRT-5066 R.1: 6.1 (LF-GSV-5066-26 R1, item 1.2 'Materiais e produtos para manutenção da ETEO', 1 UN × R$ 195.792,45 = NF 1.038 inteira × 1,25 × 1,2825). Custo NF × 1,603125 (fator da LF)",
+   "obs_rom": "Sem romaneio: linha da NF-e 1.038 (CCLM). Fatura no 6.1 (LF-5066 R1 item 1.2)."
+  }
+ ],
+ "memoria": [],
+ "nf_titulo": "NF-e 1.038 (CCLM Engenharia Sustentável) – materiais e produtos da ETEO (revenda) – PRT_5066",
+ "nf_subtitulo": "Preços de compra conforme DANFE de 01/12/2026 (sem IPI; Simples Nacional). Descrição como na DANFE.",
+ "nf_total_texto": "Valor total informado na NF:",
+ "nf_total": 122131.74,
+ "premissas_nf": [
+  "1.038 (CCLM) – Série 1",
+  "01/12/2026",
+  "CCLM ENGENHARIA SUSTENTAVEL LTDA",
+  "35.512.114/0001-03",
+  "GSV MONTAGENS INDUSTRIAIS LTDA – CNPJ 11.225.183/0001-60",
+  "Pedido 7603",
+  "20% de entrada e o restante 30/45 DDL (parcelas da DANFE somam material + serviço, faturado à parte)"
+ ],
+ "cadastro_notas": [
+  "Revenda, tudo no 6.1, como a LF-GSV-5066-26 R1 da PRT-5066 R.1 (aprovada pela Anglo em 17/11/2026): o item 1.2 (R$ 195.792,45) é esta NF inteira × 1,25 × 1,2825.",
+  "Preço 6.1 = custo da NF × 1,603125 (fator da fórmula da LF), 2 casas. Item a item a soma dá R$ 195.785,03, R$ 7,42 abaixo da linha da LF (arredondamento do preço unitário)."
+ ],
+ "fat_notas": [
+  "NF de remessa / outras saídas (CFOP 5949, CST 041): material comprado da CCLM e repassado sem fabricação da GSV.",
+  "Preço un. de venda = custo × 1,603125 (2 casas). Valor da linha = ROUND(Qtde × preço, 2), como na NF.",
+  "Sem romaneio – NF de compra 1.038 (CCLM Engenharia, pedido 7603). Serviços da mesma compra são faturados à parte (LF item 1.1)."
+ ]
+}

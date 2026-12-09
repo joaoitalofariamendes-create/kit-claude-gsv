@@ -1,0 +1,9 @@
+# marketplaces (repositório GitHub) e plugins que o instalador liga. Uma linha por item; # = comentário.
+marketplace anthropics/claude-plugins-official
+marketplace heydamir/unslop
+marketplace google/elephant-goldfish-model
+plugin superpowers@claude-plugins-official
+plugin frontend-design@claude-plugins-official
+plugin context7@claude-plugins-official
+plugin unslop@heydamir
+plugin egm@egm

@@ -1,0 +1,136 @@
+{
+ "romaneio": "NF935077",
+ "romaneio_txt": "a emitir (NF-e 935.077)",
+ "prt_txt": "PRT_5067 - PAINEIS ELETRICOS BAIXA TENSAO LABORATORIO",
+ "data_rom": "romaneio ainda não emitido",
+ "itens": [
+  {
+   "ref": "P1",
+   "cod_nf": "13625403",
+   "desc": "SRB 301MC-24V",
+   "ncm": "85364100",
+   "cfop": "6101",
+   "un_nf": "PC",
+   "qtd_nf": 1,
+   "preco_nf": 498.25,
+   "nfe": "935077",
+   "item_rom": 1,
+   "item_rom_pq": "-",
+   "desc_rom": "SRB 301MC-24V",
+   "qtd_rom": 1,
+   "un_rom": "PÇ",
+   "un_prt": "pç",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.85
+   },
+   "obs": "PRT-5067 r1: 6.1 (LF-GSV-5067-26 rev. 1). Componente de segurança dos painéis 1.1–1.18 da LF (preço do painel inclui os componentes) → descontar na medição dos painéis. Custo NF com IPI × 1,85 (fator da LF), mesmo critério da NF-e 934.230"
+  },
+  {
+   "ref": "P2",
+   "cod_nf": "191846",
+   "desc": "TLC-60 C-VD/AM/VM-BZ 24VDC",
+   "ncm": "94054900",
+   "cfop": "6101",
+   "un_nf": "PC",
+   "qtd_nf": 25,
+   "preco_nf": 340.4972,
+   "nfe": "935077",
+   "item_rom": 2,
+   "item_rom_pq": "-",
+   "desc_rom": "TLC-60 C-VD/AM/VM-BZ 24VDC",
+   "qtd_rom": 25,
+   "un_rom": "PÇ",
+   "un_prt": "pç",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.85
+   },
+   "obs": "PRT-5067 r1: 6.1 (LF-GSV-5067-26 rev. 1). Componente de segurança dos painéis 1.1–1.18 da LF (preço do painel inclui os componentes) → descontar na medição dos painéis. Custo NF com IPI × 1,85 (fator da LF), mesmo critério da NF-e 934.230"
+  },
+  {
+   "ref": "P3",
+   "cod_nf": "12650914",
+   "desc": "DP2/14+EL111+S1LS/14 24Vca/cc BA9S",
+   "ncm": "85365090",
+   "cfop": "6101",
+   "un_nf": "PC",
+   "qtd_nf": 25,
+   "preco_nf": 150.098,
+   "nfe": "935077",
+   "item_rom": 3,
+   "item_rom_pq": "-",
+   "desc_rom": "DP2/14+EL111+S1LS/14 24Vca/cc BA9S",
+   "qtd_rom": 25,
+   "un_rom": "PÇ",
+   "un_prt": "pç",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.85
+   },
+   "obs": "PRT-5067 r1: 6.1 (LF-GSV-5067-26 rev. 1). Componente de segurança dos painéis 1.1–1.18 da LF (preço do painel inclui os componentes) → descontar na medição dos painéis. Custo NF com IPI × 1,85 (fator da LF), mesmo critério da NF-e 934.230"
+  },
+  {
+   "ref": "P4",
+   "cod_nf": "14604125",
+   "desc": "CLB2/16 + CLP 110 + CLP001 + S1LS/16 24Vca/cc",
+   "ncm": "85365090",
+   "cfop": "6101",
+   "un_nf": "PC",
+   "qtd_nf": 25,
+   "preco_nf": 81.492,
+   "nfe": "935077",
+   "item_rom": 4,
+   "item_rom_pq": "-",
+   "desc_rom": "CLB2/16 + CLP 110 + CLP001 + S1LS/16 24Vca/cc",
+   "qtd_rom": 25,
+   "un_rom": "PÇ",
+   "un_prt": "pç",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.85
+   },
+   "obs": "PRT-5067 r1: 6.1 (LF-GSV-5067-26 rev. 1). Componente de segurança dos painéis 1.1–1.18 da LF (preço do painel inclui os componentes) → descontar na medição dos painéis. Custo NF com IPI × 1,85 (fator da LF), mesmo critério da NF-e 934.230"
+  }
+ ],
+ "memoria": [],
+ "nf_titulo": "NF-e 935.077 (ACE Schmersal) – componentes de segurança NR-12 (revenda) – PRT_5067",
+ "nf_subtitulo": "4 linhas da DANFE; custo unitário com IPI (produtos R$ 13.514,17 + IPI R$ 1.286,26).",
+ "nf_total_texto": "Valor total da NF de compra (com IPI):",
+ "nf_total": 14800.43,
+ "premissas_nf": [
+  "935.077 (ACE Schmersal) – Série 4",
+  "30/11/2026",
+  "ACE SCHMERSAL ELETROELETRONICA INDL LTDA",
+  "61.854.147/0001-33",
+  "GSV MONTAGENS INDUSTRIAIS LTDA – CNPJ 11.225.183/0001-60",
+  "Pedido 12756953",
+  "30/12/26 R$ 8.043,35 e 29/01/27 R$ 6.757,08"
+ ],
+ "cadastro_notas": [
+  "Revenda no 6.1 da PRT-5067 r1. Os itens não têm linha própria na LF-GSV-5067-26: estão dentro dos painéis 1.1–1.18 (\"incluindo os componentes de segurança\").",
+  "Preço 6.1 = custo da NF com IPI × 1,85, o fator da LF-GSV-5067-26 rev. 1. Mesmo critério da NF-e 934.230 (Maraísa, 08/12).",
+  "Mapa de cotação: orçamento Schmersal 12749935 (R$ 89.152,52), aprovado pelo gestor (Douglas, 13/11). Mesmo pedido da NF-e 934.230; as duas notas somam R$ 80.237,27 (orçamento menos 10%)."
+ ],
+ "fat_notas": [
+  "NF de outras saídas (CFOP 5949, CST 041): componentes comprados da ACE Schmersal e repassados sem fabricação da GSV.",
+  "Preço un. de venda = custo com IPI × 1,85 (2 casas). Valor da linha = ROUND(Qtde × preço, 2), como na NF.",
+  "Romaneio ainda não emitido. NF de compra 935.077 (ACE Schmersal)."
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "romaneio": "NF882361",
+ "romaneio_txt": "a emitir (NF-e 882.361)",
+ "prt_txt": "PRT_5043 - FORNECIMENTO DE MATERIAIS PARA NRS",
+ "data_rom": "romaneio ainda não emitido",
+ "itens": [
+  {
+   "ref": "P1",
+   "cod_nf": "99",
+   "desc": "ARRUELA LISA COMUM FERRO ZINCADO 3/8 C. 1009",
+   "ncm": "73182200",
+   "cfop": "5102",
+   "un_nf": "CT",
+   "qtd_nf": 60,
+   "preco_nf": 13.56,
+   "nfe": "882361",
+   "item_rom": 1,
+   "item_rom_pq": "-",
+   "desc_rom": "ARRUELA LISA COMUM FERRO ZINCADO 3/8 C. 1009",
+   "qtd_rom": 60,
+   "un_rom": "CT",
+   "un_prt": "kg",
+   "conv": {
+    "tipo": "fator",
+    "f": 0.428
+   },
+   "item_prt": "2.23.2",
+   "preco": {
+    "tipo": "pq",
+    "valor": 137.0259
+   },
+   "obs": "PRT-5043 R.4 item 2.23.2 (kg). Peso por CT do romaneio 5106 (mesmos códigos G.A. Silva, 8,56 kg / 20 CT); a DANFE só traz peso bruto (218,5 kg). Passa o saldo do 2.23.2 na R.4 (144,17 kg após o BM 5033) → INCLUIR NA REVISÃO DA PRT. Decisão do João, 09/12",
+   "obs_rom": "Sem romaneio; 60 CT × 0.428 kg/CT (romaneio 5106) = 25.68 kg"
+  },
+  {
+   "ref": "P2",
+   "cod_nf": "1229",
+   "desc": "PARAFUSO SEXTAVADO NC FERRO ZINCADO 3/8 X 2 C. 1040",
+   "ncm": "73181500",
+   "cfop": "5102",
+   "un_nf": "CT",
+   "qtd_nf": 60,
+   "preco_nf": 63.75,
+   "nfe": "882361",
+   "item_rom": 2,
+   "item_rom_pq": "-",
+   "desc_rom": "PARAFUSO SEXTAVADO NC FERRO ZINCADO 3/8 X 2 C. 1040",
+   "qtd_rom": 60,
+   "un_rom": "CT",
+   "un_prt": "kg",
+   "conv": {
+    "tipo": "fator",
+    "f": 3.213
+   },
+   "item_prt": "2.23.2",
+   "preco": {
+    "tipo": "pq",
+    "valor": 137.0259
+   },
+   "obs": "PRT-5043 R.4 item 2.23.2 (kg). Peso por CT do romaneio 5106 (mesmos códigos G.A. Silva, 64,26 kg / 20 CT); a DANFE só traz peso bruto (218,5 kg). Passa o saldo do 2.23.2 na R.4 (144,17 kg após o BM 5033) → INCLUIR NA REVISÃO DA PRT. Decisão do João, 09/12",
+   "obs_rom": "Sem romaneio; 60 CT × 3.213 kg/CT (romaneio 5106) = 192.78 kg"
+  },
+  {
+   "ref": "P3",
+   "cod_nf": "5621",
+   "desc": "PORCA SEXTAVADA NC ZINCADO 3/8 C. 1155",
+   "ncm": "73181600",
+   "cfop": "5102",
+   "un_nf": "CT",
+   "qtd_nf": 60,
+   "preco_nf": 14.64,
+   "nfe": "882361",
+   "item_rom": 3,
+   "item_rom_pq": "-",
+   "desc_rom": "PORCA SEXTAVADA NC ZINCADO 3/8 C. 1155",
+   "qtd_rom": 60,
+   "un_rom": "CT",
+   "un_prt": "kg",
+   "conv": {
+    "tipo": "fator",
+    "f": 0.809
+   },
+   "item_prt": "2.23.2",
+   "preco": {
+    "tipo": "pq",
+    "valor": 137.0259
+   },
+   "obs": "PRT-5043 R.4 item 2.23.2 (kg). Peso por CT do romaneio 5106 (mesmos códigos G.A. Silva, 16,18 kg / 20 CT); a DANFE só traz peso bruto (218,5 kg). Passa o saldo do 2.23.2 na R.4 (144,17 kg após o BM 5033) → INCLUIR NA REVISÃO DA PRT. Decisão do João, 09/12",
+   "obs_rom": "Sem romaneio; 60 CT × 0.809 kg/CT (romaneio 5106) = 48.54 kg"
+  }
+ ],
+ "memoria": [],
+ "nf_titulo": "NF-e 882.361 (G.A. Silva) – parafusos, porcas e arruelas 3/8\" (revenda) – PRT_5043",
+ "nf_subtitulo": "3 linhas da DANFE, 60 CT cada; sem IPI (produtos R$ 5.517,00).",
+ "nf_total_texto": "Valor total da NF de compra:",
+ "nf_total": 5517.0,
+ "premissas_nf": [
+  "882.361 (G.A. Silva) – Série 1",
+  "27/11/2026",
+  "G.A. SILVA PARAFUSOS, MAQUINAS E FERRAMENTAS LTDA",
+  "02.532.281/0002-30",
+  "GSV MONTAGENS INDUSTRIAIS LTDA – CNPJ 11.225.183/0001-60",
+  "Pedido de venda 1169017",
+  "23/12/26, 22/01/27 e 21/02/27 – R$ 1.839,00 cada"
+ ],
+ "cadastro_notas": [
+  "Revenda no item 2.23.2 da PQ (PRT-5043 R.4), preço da PQ por kg (R$ 137,0259).",
+  "Peso: 60 CT × kg/CT do romaneio 5106 (mesmos produtos G.A. Silva: arruela 0,428; parafuso 3,213; porca 0,809 kg/CT) = 267,00 kg. A DANFE traz só peso bruto (218,5 kg). Decisão do João, 09/12.",
+  "Saldo do 2.23.2 na R.4 = 144,17 kg (320 − 86,83 medidos − 89 do BM 5033): passa 122,83 kg (R$ 16.830,77) → revisão da PRT."
+ ],
+ "fat_notas": [
+  "NF de outras saídas (CFOP 5949, CST 041): parafusos, porcas e arruelas comprados da G.A. Silva e repassados sem fabricação da GSV.",
+  "Preço un. de venda = preço da PQ do 2.23.2 por kg (2 casas). Qtde em kg = 60 CT × kg/CT do romaneio 5106. Linha = ROUND(Qtde × preço, 2).",
+  "Romaneio ainda não emitido. NF de compra 882.361 (G.A. Silva)."
+ ]
+}

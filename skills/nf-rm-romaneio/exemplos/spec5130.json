@@ -1,0 +1,76 @@
+{
+ "romaneio": "5130",
+ "romaneio_txt": "2026-5130",
+ "prt_txt": "PRT_5043 - FORNECIMENTO DE MATERIAIS PARA NRS",
+ "data_rom": "emissão 08/12/2026",
+ "produtos": [
+  {
+   "ref": "I1",
+   "item": "2.2.1",
+   "desc": "Fornecimento e fabricação de estrutura metálica leve ou perfilados (até 25kg/m) ASTM A36, incluindo pintura de fundo e acabamento",
+   "ncm": "73089010",
+   "un": "t",
+   "preco": 35422.2,
+   "obs": "Romaneio 5130 item 1: chapa 190 x 3000 mm (rodapé), 73 pç, 1.650 kg. Cabe no saldo da PRT-5043 R.4 (aprovada pela Anglo em 07/12) (8,85 t)."
+  },
+  {
+   "ref": "I2",
+   "item": "2.11.1",
+   "desc": "Fabricação e Fornecimento de chapa Expandida leve - ASTM-A36, SAE-1008/1020",
+   "ncm": "73089010",
+   "un": "t",
+   "preco": 34840.08,
+   "obs": "Romaneio 5130 item 2: chapa expandida 1200 x 3000 mm, 31 pç, 995 kg. Cabe no saldo da PRT-5043 R.4 (aprovada pela Anglo em 07/12) (14,67 t)."
+  },
+  {
+   "ref": "I3",
+   "item": "2.4.1",
+   "desc": "Fornecimento e fabricação de estrutura metálica leve ou perfilados (até 25kg/m) ASTM A36 ou A572, incluindo pintura de fundo e acabamento",
+   "ncm": "73089010",
+   "un": "t",
+   "preco": 35422.2,
+   "obs": "Romaneio 5130 item 3: cantoneira 1.1/4\" x 1/4\" (barras de 6 m), 66 pç, 1.130 kg. Cabe no saldo da PRT-5043 R.4 (aprovada pela Anglo em 07/12) (8,36 t)."
+  }
+ ],
+ "linhas_rom": [
+  {
+   "item_rom": "1",
+   "item_rom_pq": "2.2.1",
+   "desc": "CHAPA 190 X 3000 MM (RODAPÉ)",
+   "qtd": 73,
+   "un": "PÇ",
+   "peso": 1650.0,
+   "ref": "I1",
+   "obs": ""
+  },
+  {
+   "item_rom": "2",
+   "item_rom_pq": "2.11.1",
+   "desc": "CHAPA EXPANDIDA 1200 X 3000 MM",
+   "qtd": 31,
+   "un": "PÇ",
+   "peso": 995.0,
+   "ref": "I2",
+   "obs": ""
+  },
+  {
+   "item_rom": "3",
+   "item_rom_pq": "2.4.1",
+   "desc": "CANTONEIRA 1.1/4\" X 1/4\" (BARRAS DE 6 M)",
+   "qtd": 66,
+   "un": "PÇ",
+   "peso": 1130.0,
+   "ref": "I3",
+   "obs": ""
+  }
+ ],
+ "fat_notas": [
+  "Material fabricado pela GSV → NF de venda de produção (CFOP 5101, CST 000). Regra da Maraísa (23/11): todo material que passa por fabricação da GSV sai em NF de venda.",
+  "Preço un. de venda = preço da PQ contratual (R$/t, já com impostos), sem arredondar. Valor da linha = ROUND(Qtde × preço, 2), como na NF.",
+  "Qtde = peso do romaneio (Mateus) ÷ 1000, com 4 casas (o Omie emite a quantidade com 4 casas). Detalhe na aba Romaneio.",
+  "Romaneio 2026-5130 (3 itens, 3.775 kg): 2.2.1 1,6500 t e 2.4.1 1,1300 t (R$ 35.422,20/t); 2.11.1 0,9950 t (R$ 34.840,08/t). Dentro do saldo da PRT-5043 R.4. Sem LF válida na PRT (só LF da 5040 em DESATUALIZADO)."
+ ],
+ "rom_notas": [
+  "Itens da PQ conforme a coluna ITEM DA PROPOSTA do romaneio; pesos do romaneio e do e-mail do Mateus (07/12 19h34)."
+ ]
+}

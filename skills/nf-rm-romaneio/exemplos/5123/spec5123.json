@@ -1,0 +1,100 @@
+{
+ "romaneio": "5123",
+ "romaneio_txt": "2026-5123",
+ "prt_txt": "PRT_5037 - FORNECIMENTO E MONTAGEM DE COBERTURA METALICA",
+ "data_rom": "emissão 03/12/2026",
+ "produtos": [
+  {
+   "ref": "I1",
+   "item": "2.3.2",
+   "desc": "Fornecimento e fabricação de estrutura metálica média ou perfilados (25@80kg/m) ASTM A572 ou A36, incluindo pintura de fundo e acabamento",
+   "ncm": "73089010",
+   "un": "t",
+   "preco": 35422.2,
+   "obs": "Romaneio 5123: estrutura da cobertura do depósito de lubrificantes (pés de apoio, tesouras e suportes em W200x26,0 com chapas soldadas), des. B240-13-21562/21563/21564. Peso TEÓRICO da lista de material dos desenhos (aba Memória de Peso). PRT-5037 R.1 aprovada em 01/12/2026: 2.3.2 = 3,2 t (cabe). A LF-5037 só tem aterramento: nada desta NF é 6.1."
+  }
+ ],
+ "linhas_rom": [
+  {
+   "item_rom": "1",
+   "item_rom_pq": "2.3.2",
+   "desc": "PÉ DE APOIO (PEÇAS 02 E 04) - PERFIL W200X26,0 KG/M COM CHAPA DE BASE - 4310 MM - DES. B240-13-21562",
+   "qtd": 2,
+   "un": "PÇ",
+   "peso": 243.1,
+   "ref": "I1",
+   "obs": "A01–A04 do 21562"
+  },
+  {
+   "item_rom": "2",
+   "item_rom_pq": "2.3.2",
+   "desc": "TESOURA LADO ESQUERDO (PEÇA 01) - PERFIL W200X26,0 KG/M COM SUPORTES DAS TERÇAS - 5900 MM - DES. B240-13-21562",
+   "qtd": 1,
+   "un": "PÇ",
+   "peso": 183.9,
+   "ref": "I1",
+   "obs": "A09–A13 + A05–A07 (sup. calha) e A14–A15 (lig. platibanda) do 21562"
+  },
+  {
+   "item_rom": "3",
+   "item_rom_pq": "2.3.2",
+   "desc": "SUPORTE DA TESOURA (PEÇA 03) - PERFIL W200X26,0 KG/M - 1367 MM - DES. B240-13-21562",
+   "qtd": 1,
+   "un": "PÇ",
+   "peso": 71.94,
+   "ref": "I1",
+   "obs": "A16–A21 do 21562"
+  },
+  {
+   "item_rom": "4",
+   "item_rom_pq": "2.3.2",
+   "desc": "TESOURA CENTRAL (PEÇA 02) - PERFIL W200X26,0 KG/M COM SUPORTES DAS TERÇAS - 5900 MM - DES. B240-13-21563",
+   "qtd": 1,
+   "un": "PÇ",
+   "peso": 170.61,
+   "ref": "I1",
+   "obs": "A09–A13 do 21563"
+  },
+  {
+   "item_rom": "5",
+   "item_rom_pq": "2.3.2",
+   "desc": "SUPORTE DA TESOURA (PEÇA 08) - PERFIL W200X26,0 KG/M - 1367 MM - DES. B240-13-21563",
+   "qtd": 1,
+   "un": "PÇ",
+   "peso": 71.94,
+   "ref": "I1",
+   "obs": "A16–A21 do 21563"
+  },
+  {
+   "item_rom": "6",
+   "item_rom_pq": "2.3.2",
+   "desc": "TESOURA CENTRAL (PEÇA 02) - PERFIL W200X26,0 KG/M COM SUPORTES DAS TERÇAS - 5900 MM - DES. B240-13-21564",
+   "qtd": 1,
+   "un": "PÇ",
+   "peso": 170.61,
+   "ref": "I1",
+   "obs": "A09–A13 do 21564"
+  },
+  {
+   "item_rom": "7",
+   "item_rom_pq": "2.3.2",
+   "desc": "SUPORTE DA TESOURA (PEÇA 08) - PERFIL W200X26,0 KG/M - 1367 MM - DES. B240-13-21564",
+   "qtd": 1,
+   "un": "PÇ",
+   "peso": 92.04,
+   "ref": "I1",
+   "obs": "A16–A22 do 21564 (A21 = 4 pç pelo peso da lista)"
+  }
+ ],
+ "fat_notas": [
+  "Material fabricado pela GSV → NF de venda de produção (CFOP 5101, CST 000): todo material que passa por fabricação da GSV sai em NF de venda (Maraísa 23/11).",
+  "Preço un. de venda = preço da PQ contratual (R$/t, já com impostos). Valor da linha = ROUND(Qtde × preço, 2), como na NF.",
+  "Qtde = peso TEÓRICO ÷ 1000, com 4 casas (o Omie emite a quantidade com 4 casas). Decisão do João (03/12): com todas as dimensões no desenho, vale o peso teórico (aba Memória de Peso).",
+  "Romaneio 2026-5123 (7 itens): 1004.14 kg teóricos (perfis W200x26,0 884,36 kg + chapas/tubo/cantoneira) → item 2.3.2 (R$ 35.422,20/t). O romaneio do Mateus dizia 1.090 kg; o João corrigiu para 1.110 kg; teórico 1004.14 kg."
+ ],
+ "rom_notas": [
+  "Peso por linha = peso teórico da lista de material dos desenhos B240-13-21562/21563/21564 r0 (aço 7.850 kg/m³; W200x26,0 = 26,0 kg/m, como na lista). Parafusos, porcas e arruelas (P01–P06) fora: não estão no romaneio.",
+  "O romaneio cita REV. 1 dos desenhos; no Drive (SGQ\\07. PROJETOS\\PRT_5037) só há a r0.",
+  "Desenho 21564, posição A21 (chapa 190 x 64 x 3/8\"): a lista diz 12 pç, mas o peso total (3,60 kg) é de 4 pç, como nos desenhos 21562/21563. Considerado 4 pç; se forem 12, +7,27 kg."
+ ]
+}

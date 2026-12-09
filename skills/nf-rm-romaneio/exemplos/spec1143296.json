@@ -1,0 +1,327 @@
+{
+ "romaneio": "NF1143296",
+ "romaneio_txt": "a emitir (NF-e 1.143.296)",
+ "prt_txt": "PRT_5037 - FORNECIMENTO E MONTAGEM DE COBERTURA METALICA",
+ "data_rom": "romaneio ainda não emitido",
+ "itens": [
+  {
+   "ref": "P1",
+   "cod_nf": "633",
+   "desc": "ARRUELA LISA ZINCADA 1/4",
+   "ncm": "73182200",
+   "cfop": "5102",
+   "un_nf": "PC",
+   "qtd_nf": 3,
+   "preco_nf": 0.096667,
+   "nfe": "1143296",
+   "item_rom": 1,
+   "item_rom_pq": "-",
+   "desc_rom": "ARRUELA LISA ZINCADA 1/4",
+   "qtd_rom": 3,
+   "un_rom": "PC",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "un_prt": "pç",
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.85
+   },
+   "obs": "PRT-5037 R.1: 6.1 pela LF da 5037 (cabeçalho LF-GSV-5065-26 rev.0), linha 1.6 arruela lisa 1/4\". Custo NF × 1,85 (fator da LF)"
+  },
+  {
+   "ref": "P2",
+   "cod_nf": "32161",
+   "desc": "CABO DE COBRE NU 50MM2 7F NBR6524",
+   "ncm": "74130000",
+   "cfop": "5102",
+   "un_nf": "M",
+   "qtd_nf": 20,
+   "preco_nf": 56.6925,
+   "nfe": "1143296",
+   "item_rom": 2,
+   "item_rom_pq": "-",
+   "desc_rom": "CABO DE COBRE NU 50MM2 7F NBR6524",
+   "qtd_rom": 20,
+   "un_rom": "M",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "un_prt": "m",
+   "item_prt": "3.1.1.4",
+   "preco": {
+    "tipo": "pq",
+    "valor": 64.70027388
+   },
+   "obs": "PRT-5037 R.1 item 3.1.1.4 (preço da PQ)"
+  },
+  {
+   "ref": "P3",
+   "cod_nf": "38634",
+   "desc": "CAIXA INSPECAO ATERRAM 300X300MM CONICA",
+   "ncm": "85354090",
+   "cfop": "5102",
+   "un_nf": "PC",
+   "qtd_nf": 1,
+   "preco_nf": 31.32,
+   "nfe": "1143296",
+   "item_rom": 3,
+   "item_rom_pq": "-",
+   "desc_rom": "CAIXA INSPECAO ATERRAM 300X300MM CONICA",
+   "qtd_rom": 1,
+   "un_rom": "PC",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "un_prt": "pç",
+   "item_prt": "3.1.2.5",
+   "preco": {
+    "tipo": "pq",
+    "valor": 38.98626336
+   },
+   "obs": "PRT-5037 R.1 item 3.1.2.5 (preço da PQ)",
+   "custo_mais": [
+    "P11"
+   ],
+   "desc_fat": "CAIXA INSPECAO ATERRAM 300X300MM CONICA COM TAMPA FERRO FUNDIDO"
+  },
+  {
+   "ref": "P4",
+   "cod_nf": "33837",
+   "desc": "CONECTOR COMP ATERRAM 35-70MM2//16-70MM2",
+   "ncm": "85359090",
+   "cfop": "5102",
+   "un_nf": "PC",
+   "qtd_nf": 6,
+   "preco_nf": 22.973333,
+   "nfe": "1143296",
+   "item_rom": 4,
+   "item_rom_pq": "-",
+   "desc_rom": "CONECTOR COMP ATERRAM 35-70MM2//16-70MM2",
+   "qtd_rom": 6,
+   "un_rom": "PC",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "un_prt": "pç",
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.85
+   },
+   "obs": "PRT-5037 R.1: 6.1 pela LF da 5037 (cabeçalho LF-GSV-5065-26 rev.0), linha 1.2 conector cabo-cabo 50 mm². Custo NF × 1,85 (fator da LF)"
+  },
+  {
+   "ref": "P5",
+   "cod_nf": "33836",
+   "desc": "CONECTOR COMP ATERRAM 5/8\"-70MM2 SACG",
+   "ncm": "85359090",
+   "cfop": "5102",
+   "un_nf": "PC",
+   "qtd_nf": 1,
+   "preco_nf": 43.72,
+   "nfe": "1143296",
+   "item_rom": 5,
+   "item_rom_pq": "-",
+   "desc_rom": "CONECTOR COMP ATERRAM 5/8\"-70MM2 SACG",
+   "qtd_rom": 1,
+   "un_rom": "PC",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "un_prt": "pç",
+   "item_prt": "3.1.2.2",
+   "preco": {
+    "tipo": "pq",
+    "valor": 37.10589696
+   },
+   "obs": "PRT-5037 R.1 item 3.1.2.2 (preço da PQ): conector de compressão cabo-haste 5/8\"-70 mm² = grampo cabo-haste #25-70 mm² da R.1"
+  },
+  {
+   "ref": "P6",
+   "cod_nf": "36857",
+   "desc": "CONECTOR COMP ATERRAM 95-120//95-120MM2",
+   "ncm": "85359090",
+   "cfop": "5102",
+   "un_nf": "PC",
+   "qtd_nf": 3,
+   "preco_nf": 36.913333,
+   "nfe": "1143296",
+   "item_rom": 6,
+   "item_rom_pq": "-",
+   "desc_rom": "CONECTOR COMP ATERRAM 95-120//95-120MM2",
+   "qtd_rom": 3,
+   "un_rom": "PC",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "un_prt": "pç",
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.85
+   },
+   "obs": "PRT-5037 R.1: 6.1 pela LF da 5037 (cabeçalho LF-GSV-5065-26 rev.0), linha 1.3 conector cabo-haste (3 un). Custo NF × 1,85 (fator da LF)"
+  },
+  {
+   "ref": "P7",
+   "cod_nf": "3596",
+   "desc": "FITA DE ADVERTENCIA 100M PT/AM",
+   "ncm": "39201010",
+   "cfop": "5102",
+   "un_nf": "RL",
+   "qtd_nf": 1,
+   "preco_nf": 48.2,
+   "nfe": "1143296",
+   "item_rom": 7,
+   "item_rom_pq": "-",
+   "desc_rom": "FITA DE ADVERTENCIA 100M PT/AM",
+   "qtd_rom": 1,
+   "un_rom": "RL",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "un_prt": "rl",
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.85
+   },
+   "obs": "PRT-5037 R.1: 6.1 pela LF da 5037 (cabeçalho LF-GSV-5065-26 rev.0), linha 1.9 fita subterrânea. Custo NF × 1,85 (fator da LF)"
+  },
+  {
+   "ref": "P8",
+   "cod_nf": "42869",
+   "desc": "HASTE COBREADA 12,7MMX3M A/C",
+   "ncm": "73262000",
+   "cfop": "5102",
+   "un_nf": "BR",
+   "qtd_nf": 3,
+   "preco_nf": 87.003333,
+   "nfe": "1143296",
+   "item_rom": 8,
+   "item_rom_pq": "-",
+   "desc_rom": "HASTE COBREADA 12,7MMX3M A/C",
+   "qtd_rom": 3,
+   "un_rom": "BR",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "un_prt": "br",
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.85
+   },
+   "obs": "PRT-5037 R.1: 6.1 pela LF da 5037 (cabeçalho LF-GSV-5065-26 rev.0), linha 1.1 haste 5/8\" x 3 m. Custo NF × 1,85 (fator da LF)"
+  },
+  {
+   "ref": "P9",
+   "cod_nf": "16909",
+   "desc": "PARAF. P/BUCHA S10 1/4X55MM SEXT",
+   "ncm": "73181500",
+   "cfop": "5102",
+   "un_nf": "PC",
+   "qtd_nf": 3,
+   "preco_nf": 0.336667,
+   "nfe": "1143296",
+   "item_rom": 9,
+   "item_rom_pq": "-",
+   "desc_rom": "PARAF. P/BUCHA S10 1/4X55MM SEXT",
+   "qtd_rom": 3,
+   "un_rom": "PC",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "un_prt": "pç",
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.85
+   },
+   "obs": "PRT-5037 R.1: 6.1 pela LF da 5037 (cabeçalho LF-GSV-5065-26 rev.0), linha 1.5 parafuso 1/4\". Custo NF × 1,85 (fator da LF)"
+  },
+  {
+   "ref": "P10",
+   "cod_nf": "8318",
+   "desc": "PORCA SEXT. ZINCADA 1/4 MQ",
+   "ncm": "73181600",
+   "cfop": "5102",
+   "un_nf": "PC",
+   "qtd_nf": 3,
+   "preco_nf": 0.106667,
+   "nfe": "1143296",
+   "item_rom": 10,
+   "item_rom_pq": "-",
+   "desc_rom": "PORCA SEXT. ZINCADA 1/4 MQ",
+   "qtd_rom": 3,
+   "un_rom": "PC",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "un_prt": "pç",
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.85
+   },
+   "obs": "PRT-5037 R.1: 6.1 pela LF da 5037 (cabeçalho LF-GSV-5065-26 rev.0), linha 1.7 porca 1/4\". Custo NF × 1,85 (fator da LF)"
+  },
+  {
+   "ref": "P11",
+   "cod_nf": "17859",
+   "desc": "TAMPA CAIXA DE INSPECAO 300MM FERRO FUND",
+   "ncm": "85354090",
+   "cfop": "5102",
+   "un_nf": "PC",
+   "qtd_nf": 1,
+   "preco_nf": 49.29,
+   "nfe": "1143296",
+   "item_rom": 11,
+   "item_rom_pq": "-",
+   "desc_rom": "TAMPA CAIXA DE INSPECAO 300MM FERRO FUND",
+   "qtd_rom": 1,
+   "un_rom": "PC",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "fat": false,
+   "incluso_em": [
+    "P3"
+   ],
+   "un_prt": "pç",
+   "item_prt": "incluída na caixa de inspeção com tampa (3.1.2.5)",
+   "preco": {
+    "tipo": "pq",
+    "valor": 0
+   },
+   "obs": "Tampa da caixa: o 3.1.2.5 é 'caixa de inspeção COM tampa'; faturada junto da P3, sem linha própria",
+   "obs_rom": "Sem linha própria: vai dentro da caixa de inspeção P3 (3.1.2.5 com tampa)"
+  }
+ ],
+ "memoria": [],
+ "nf_titulo": "NF-e 1.143.296 (AJEL) – material de aterramento da expansão do depósito de lubrificantes – PRT_5037",
+ "nf_subtitulo": "11 linhas da DANFE; sem IPI (produtos R$ 1.817,59).",
+ "nf_total_texto": "Valor total da NF de compra:",
+ "nf_total": 1817.59,
+ "premissas_nf": [
+  "1.143.296 (AJEL) – Série 1",
+  "08/12/2026",
+  "AJEL MATERIAIS ELÉTRICOS LTDA",
+  "01.816.875/0001-29",
+  "GSV MONTAGENS INDUSTRIAIS LTDA – CNPJ 11.225.183/0001-60",
+  "Pedido 49103930",
+  "29/12/26 R$ 605,87; 05/01/27 e 19/01/27 R$ 605,86"
+ ],
+ "cadastro_notas": [
+  "Itens da PQ na PRT-5037 R.1: 3.1.1.4 (cabo nu 50 mm²), 3.1.2.2 (conector cabo-haste) e 3.1.2.5 (caixa de inspeção com tampa; a tampa vai dentro).",
+  "Demais itens: 6.1 pela LF da 5037 (cabeçalho LF-GSV-5065-26 rev.0, R$ 1.064,50 = 6.1 da R.1), preço = custo NF × 1,85 (fator da LF).",
+  "6.1 da R.1 = R$ 1.064,50, dos quais R$ 320,00 já foram na NF 5104 (fixador): esta NF passa o saldo do 6.1 → revisão da PRT."
+ ],
+ "fat_notas": [
+  "NF de outras saídas (CFOP 5949, CST 041): material de aterramento comprado da AJEL e repassado sem fabricação da GSV.",
+  "Itens da PQ: preço da PQ (2 casas). 6.1: custo NF × 1,85 (2 casas). Linha = ROUND(Qtde × preço, 2).",
+  "Romaneio ainda não emitido. NF de compra 1.143.296 (AJEL)."
+ ]
+}

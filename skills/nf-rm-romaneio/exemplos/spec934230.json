@@ -1,0 +1,292 @@
+{
+ "romaneio": "NF934230",
+ "romaneio_txt": "a emitir (NF-e 934.230)",
+ "prt_txt": "PRT_5067 - PAINEIS ELETRICOS BAIXA TENSAO LABORATORIO",
+ "data_rom": "romaneio ainda não emitido: pedido ao Mateus em 08/12/2026",
+ "itens": [
+  {
+   "ref": "P1",
+   "cod_nf": "19441501",
+   "desc": "AZM 161SK-12/12RK-024",
+   "ncm": "85365090",
+   "cfop": "6101",
+   "un_nf": "PC",
+   "qtd_nf": 15,
+   "preco_nf": 584.802667,
+   "nfe": "934230",
+   "item_rom": 1,
+   "item_rom_pq": "-",
+   "desc_rom": "AZM 161SK-12/12RK-024",
+   "qtd_rom": 15,
+   "un_rom": "PÇ",
+   "un_prt": "pç",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.85
+   },
+   "obs": "PRT-5067 r1: 6.1 (LF-GSV-5067-26 rev. 1). Componente de segurança dos painéis 1.1–1.18 da LF (preço do painel inclui os componentes) → descontar na medição dos painéis. Custo NF com IPI × 1,85 (fator da LF). Decisão da Maraísa, 08/12"
+  },
+  {
+   "ref": "P2",
+   "cod_nf": "19408501",
+   "desc": "ATUADOR AZM 161 B1",
+   "ncm": "85389090",
+   "cfop": "6101",
+   "un_nf": "PC",
+   "qtd_nf": 15,
+   "preco_nf": 17.438667,
+   "nfe": "934230",
+   "item_rom": 2,
+   "item_rom_pq": "-",
+   "desc_rom": "ATUADOR AZM 161 B1",
+   "qtd_rom": 15,
+   "un_rom": "PÇ",
+   "un_prt": "pç",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.85
+   },
+   "obs": "PRT-5067 r1: 6.1 (LF-GSV-5067-26 rev. 1). Componente de segurança dos painéis 1.1–1.18 da LF (preço do painel inclui os componentes) → descontar na medição dos painéis. Custo NF com IPI × 1,85 (fator da LF). Decisão da Maraísa, 08/12"
+  },
+  {
+   "ref": "P3",
+   "cod_nf": "11931020",
+   "desc": "SSW303HV-7S",
+   "ncm": "85364100",
+   "cfop": "6101",
+   "un_nf": "PC",
+   "qtd_nf": 12,
+   "preco_nf": 2366.995833,
+   "nfe": "934230",
+   "item_rom": 3,
+   "item_rom_pq": "-",
+   "desc_rom": "SSW303HV-7S",
+   "qtd_rom": 12,
+   "un_rom": "PÇ",
+   "un_prt": "pç",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.85
+   },
+   "obs": "PRT-5067 r1: 6.1 (LF-GSV-5067-26 rev. 1). Componente de segurança dos painéis 1.1–1.18 da LF (preço do painel inclui os componentes) → descontar na medição dos painéis. Custo NF com IPI × 1,85 (fator da LF). Decisão da Maraísa, 08/12"
+  },
+  {
+   "ref": "P4",
+   "cod_nf": "19315103",
+   "desc": "BNS 36-02Z-R",
+   "ncm": "85365090",
+   "cfop": "6101",
+   "un_nf": "PC",
+   "qtd_nf": 20,
+   "preco_nf": 187.2565,
+   "nfe": "934230",
+   "item_rom": 4,
+   "item_rom_pq": "-",
+   "desc_rom": "BNS 36-02Z-R",
+   "qtd_rom": 20,
+   "un_rom": "PÇ",
+   "un_prt": "pç",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.85
+   },
+   "obs": "PRT-5067 r1: 6.1 (LF-GSV-5067-26 rev. 1). Componente de segurança dos painéis 1.1–1.18 da LF (preço do painel inclui os componentes) → descontar na medição dos painéis. Custo NF com IPI × 1,85 (fator da LF). Decisão da Maraísa, 08/12"
+  },
+  {
+   "ref": "P5",
+   "cod_nf": "19460403",
+   "desc": "BPS 36-1",
+   "ncm": "85051910",
+   "cfop": "6101",
+   "un_nf": "PC",
+   "qtd_nf": 20,
+   "preco_nf": 55.3695,
+   "nfe": "934230",
+   "item_rom": 5,
+   "item_rom_pq": "-",
+   "desc_rom": "BPS 36-1",
+   "qtd_rom": 20,
+   "un_rom": "PÇ",
+   "un_prt": "pç",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.85
+   },
+   "obs": "PRT-5067 r1: 6.1 (LF-GSV-5067-26 rev. 1). Componente de segurança dos painéis 1.1–1.18 da LF (preço do painel inclui os componentes) → descontar na medição dos painéis. Custo NF com IPI × 1,85 (fator da LF). Decisão da Maraísa, 08/12"
+  },
+  {
+   "ref": "P6",
+   "cod_nf": "162001",
+   "desc": "LB 225 B33 YR TOPO",
+   "ncm": "85365090",
+   "cfop": "6101",
+   "un_nf": "PC",
+   "qtd_nf": 25,
+   "preco_nf": 125.5212,
+   "nfe": "934230",
+   "item_rom": 6,
+   "item_rom_pq": "-",
+   "desc_rom": "LB 225 B33 YR TOPO",
+   "qtd_rom": 25,
+   "un_rom": "PÇ",
+   "un_prt": "pç",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.85
+   },
+   "obs": "PRT-5067 r1: 6.1 (LF-GSV-5067-26 rev. 1). Componente de segurança dos painéis 1.1–1.18 da LF (preço do painel inclui os componentes) → descontar na medição dos painéis. Custo NF com IPI × 1,85 (fator da LF). Decisão da Maraísa, 08/12"
+  },
+  {
+   "ref": "P7",
+   "cod_nf": "13625403",
+   "desc": "SRB 301MC-24V",
+   "ncm": "85364100",
+   "cfop": "6101",
+   "un_nf": "PC",
+   "qtd_nf": 24,
+   "preco_nf": 498.253333,
+   "nfe": "934230",
+   "item_rom": 7,
+   "item_rom_pq": "-",
+   "desc_rom": "SRB 301MC-24V",
+   "qtd_rom": 24,
+   "un_rom": "PÇ",
+   "un_prt": "pç",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.85
+   },
+   "obs": "PRT-5067 r1: 6.1 (LF-GSV-5067-26 rev. 1). Componente de segurança dos painéis 1.1–1.18 da LF (preço do painel inclui os componentes) → descontar na medição dos painéis. Custo NF com IPI × 1,85 (fator da LF). Decisão da Maraísa, 08/12"
+  },
+  {
+   "ref": "P8",
+   "cod_nf": "10352003",
+   "desc": "E2 36/03 + E102 + Z224/60",
+   "ncm": "85365090",
+   "cfop": "6101",
+   "un_nf": "PC",
+   "qtd_nf": 25,
+   "preco_nf": 114.0628,
+   "nfe": "934230",
+   "item_rom": 8,
+   "item_rom_pq": "-",
+   "desc_rom": "E2 36/03 + E102 + Z224/60",
+   "qtd_rom": 25,
+   "un_rom": "PÇ",
+   "un_prt": "pç",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.85
+   },
+   "obs": "PRT-5067 r1: 6.1 (LF-GSV-5067-26 rev. 1). Componente de segurança dos painéis 1.1–1.18 da LF (preço do painel inclui os componentes) → descontar na medição dos painéis. Custo NF com IPI × 1,85 (fator da LF). Decisão da Maraísa, 08/12"
+  },
+  {
+   "ref": "P9",
+   "cod_nf": "120113",
+   "desc": "BASE PL L=110MM",
+   "ncm": "39269090",
+   "cfop": "6101",
+   "un_nf": "PC",
+   "qtd_nf": 25,
+   "preco_nf": 46.9496,
+   "nfe": "934230",
+   "item_rom": 9,
+   "item_rom_pq": "-",
+   "desc_rom": "BASE PL L=110MM",
+   "qtd_rom": 25,
+   "un_rom": "PÇ",
+   "un_prt": "pç",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.85
+   },
+   "obs": "PRT-5067 r1: 6.1 (LF-GSV-5067-26 rev. 1). Componente de segurança dos painéis 1.1–1.18 da LF (preço do painel inclui os componentes) → descontar na medição dos painéis. Custo NF com IPI × 1,85 (fator da LF). Decisão da Maraísa, 08/12"
+  },
+  {
+   "ref": "P10",
+   "cod_nf": "164314",
+   "desc": "PSE-A24-60S",
+   "ncm": "85044029",
+   "cfop": "6101",
+   "un_nf": "PC",
+   "qtd_nf": 25,
+   "preco_nf": 161.0132,
+   "nfe": "934230",
+   "item_rom": 10,
+   "item_rom_pq": "-",
+   "desc_rom": "PSE-A24-60S",
+   "qtd_rom": 25,
+   "un_rom": "PÇ",
+   "un_prt": "pç",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.85
+   },
+   "obs": "PRT-5067 r1: 6.1 (LF-GSV-5067-26 rev. 1). Componente de segurança dos painéis 1.1–1.18 da LF (preço do painel inclui os componentes) → descontar na medição dos painéis. Custo NF com IPI × 1,85 (fator da LF). Decisão da Maraísa, 08/12"
+  }
+ ],
+ "memoria": [],
+ "nf_titulo": "NF-e 934.230 (ACE Schmersal) – componentes de segurança NR-12 (revenda) – PRT_5067",
+ "nf_subtitulo": "10 linhas da DANFE; custo unitário com IPI (produtos R$ 62.104,69 + IPI R$ 3.332,15).",
+ "nf_total_texto": "Valor total da NF de compra (com IPI):",
+ "nf_total": 65436.84,
+ "premissas_nf": [
+  "934.230 (ACE Schmersal) – Série 4",
+  "27/11/2026",
+  "ACE SCHMERSAL ELETROELETRONICA INDL LTDA",
+  "61.854.147/0001-33",
+  "GSV MONTAGENS INDUSTRIAIS LTDA – CNPJ 11.225.183/0001-60",
+  "Pedido 12756953",
+  "28/12/26 R$ 34.384,50 e 26/01/27 R$ 31.052,34"
+ ],
+ "cadastro_notas": [
+  "Revenda no 6.1 da PRT-5067 r1. Os itens não têm linha própria na LF-GSV-5067-26: estão dentro dos painéis 1.1–1.18 (\"incluindo os componentes de segurança\").",
+  "Preço 6.1 = custo da NF com IPI × 1,85, o fator da LF-GSV-5067-26 rev. 1. Decisão da Maraísa, 08/12.",
+  "Mapa de cotação: orçamento Schmersal 12749935 (R$ 89.152,52), aprovado pelo gestor (Douglas, 13/11, e-mail \"PAINEIS ELETRICOS BAIXA TENSAO LABORATORIO - PRT 5067\"). Esta NF é entrega parcial do orçamento."
+ ],
+ "fat_notas": [
+  "NF de outras saídas (CFOP 5949, CST 041): componentes comprados da ACE Schmersal e repassados sem fabricação da GSV.",
+  "Preço un. de venda = custo com IPI × 1,85 (2 casas). Valor da linha = ROUND(Qtde × preço, 2), como na NF.",
+  "Romaneio ainda não emitido (pedido ao Mateus em 08/12). NF de compra 934.230 (ACE Schmersal)."
+ ]
+}

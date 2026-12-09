@@ -1,0 +1,58 @@
+{
+ "romaneio": "NF9170",
+ "romaneio_txt": "a emitir (NF-e 9.170)",
+ "prt_txt": "PRT_5007 - MONT ELETROMECANICAS PARA NOVAS PERFURATRIZES FORNO ELETRICO 1 (511-FE-001) BICAS 1 E 2",
+ "data_rom": "romaneio ainda não emitido: pedido ao Mateus em 08/12/2026",
+ "itens": [
+  {
+   "ref": "P1",
+   "cod_nf": "CN100956",
+   "desc": "HORN STROBE 15/30/75/110/135/185 CD",
+   "ncm": "85319000",
+   "cfop": "6102",
+   "un_nf": "PC",
+   "qtd_nf": 4,
+   "preco_nf": 277.07,
+   "nfe": "9170",
+   "item_rom": 1,
+   "item_rom_pq": "-",
+   "desc_rom": "HORN STROBE 15/30/75/110/135/185 CD",
+   "qtd_rom": 4,
+   "un_rom": "PÇ",
+   "un_prt": "pç",
+   "conv": {
+    "tipo": "1:1"
+   },
+   "item_prt": "6.1",
+   "preco": {
+    "tipo": "61",
+    "fator": 1.790625
+   },
+   "obs": "PRT-5007 R.3: 6.1 (sem item na PQ; sem LF válida na R.3). Custo NF (produto, sem frete) × 1,790625 (regra do contrato). Mapa de cotação aprovado pela Anglo (Tarcísio 25/11, Ildeu 26/11)"
+  }
+ ],
+ "memoria": [],
+ "nf_titulo": "NF-e 9.170 (Danke) – horn strobe para alarme de incêndio (revenda) – PRT_5007",
+ "nf_subtitulo": "1 linha da DANFE; custo = valor do produto (sem IPI). Frete da compra R$ 75,00 fora do custo (o fator já inclui frete).",
+ "nf_total_texto": "Valor dos produtos da NF de compra (total da nota R$ 1.183,28 – frete R$ 75,00):",
+ "nf_total": 1108.28,
+ "premissas_nf": [
+  "9.170 (Danke) – Série 1",
+  "26/11/2026",
+  "DANKE DO BRASIL COMERCIO IMPORTACAO E EXPORTACAO LTDA",
+  "05.634.508/0001-65",
+  "GSV MONTAGENS INDUSTRIAIS LTDA – CNPJ 11.225.183/0001-60",
+  "OC MS-00000768",
+  "boleto (DDA); DANFE sem duplicatas"
+ ],
+ "cadastro_notas": [
+  "Revenda no 6.1 da PRT-5007 R.3 (aprovada). Sem item na PQ e sem LF válida na R.3 → fator do contrato 1,790625 (1,25 × 1,4325), como as tampas cegas da NF-RM-5101-5007.",
+  "Custo = R$ 277,07/pç, valor do produto na DANFE e no mapa de cotação. Frete da compra (R$ 75,00) fora: o fator já tem 15% de frete.",
+  "Mapa de cotação: e-mail \"MAPA DE ALARME DE INCENDIO\" (Danke R$ 277,07 × Reobote R$ 2.486,26), aprovado por Tarcísio (Progen, 25/11) e Ildeu Duarte (Anglo, 26/11)."
+ ],
+ "fat_notas": [
+  "NF de outras saídas (CFOP 5949, CST 041): equipamento comprado da Danke e repassado sem fabricação da GSV.",
+  "Preço un. de venda = custo × 1,790625 (2 casas). Valor da linha = ROUND(Qtde × preço, 2), como na NF.",
+  "Romaneio ainda não emitido (pedido ao Mateus em 08/12). NF de compra 9.170 (Danke)."
+ ]
+}

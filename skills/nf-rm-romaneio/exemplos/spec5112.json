@@ -1,0 +1,675 @@
+{
+ "romaneio": "5112",
+ "romaneio_txt": "2026-5112",
+ "prt_txt": "PRT-5019",
+ "data_rom": "17/11/2026",
+ "itens": [
+  {
+   "ref": "P1",
+   "cod_nf": "50761",
+   "desc": "ESTOJO A193 B7 UNC 3/4-10 X 4-1/4' (108MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "ncm": "73181500",
+   "cfop": "6101",
+   "un_nf": "CT",
+   "qtd_nf": 0.4,
+   "preco_nf": 776.35,
+   "nfe": "146574",
+   "un_prt": "kg",
+   "conv": {
+    "tipo": "kg"
+   },
+   "item_prt": "2.23.5",
+   "preco": {
+    "tipo": "pq",
+    "valor": 158.3208
+   },
+   "obs": "OK – romaneio 2.23.5 (parafusaria ASTM em kg); preço da PQ contratual; peso na aba Memória de Peso (peso líquido da NF); PRT r2 prevê 80 kg (65,56 kg já na NF 5062)",
+   "item_rom": 1,
+   "item_rom_pq": "2.23.5",
+   "desc_rom": "ESTOJO A193 B7 UNC 3/4-10 X 4-1/4' (108MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "qtd_rom": 0.4,
+   "un_rom": "CT",
+   "obs_rom": "0.4 CT = 40 pç"
+  },
+  {
+   "ref": "P2",
+   "cod_nf": "50717",
+   "desc": "ESTOJO A193 B7 UNC 5/8-11 X 3-1/2' (89MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "ncm": "73181500",
+   "cfop": "6101",
+   "un_nf": "CT",
+   "qtd_nf": 0.04,
+   "preco_nf": 487.5,
+   "nfe": "146574",
+   "un_prt": "kg",
+   "conv": {
+    "tipo": "kg"
+   },
+   "item_prt": "2.23.5",
+   "preco": {
+    "tipo": "pq",
+    "valor": 158.3208
+   },
+   "obs": "OK – romaneio 2.23.5 (parafusaria ASTM em kg); preço da PQ contratual; peso na aba Memória de Peso (peso líquido da NF); PRT r2 prevê 80 kg (65,56 kg já na NF 5062)",
+   "item_rom": 2,
+   "item_rom_pq": "2.23.5",
+   "desc_rom": "ESTOJO A193 B7 UNC 5/8-11 X 3-1/2' (89MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "qtd_rom": 0.04,
+   "un_rom": "CT",
+   "obs_rom": "0.04 CT = 4 pç"
+  },
+  {
+   "ref": "P3",
+   "cod_nf": "50758",
+   "desc": "ESTOJO A193 B7 UNC 3/4-10 X 3-1/2' (89MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "ncm": "73181500",
+   "cfop": "6101",
+   "un_nf": "CT",
+   "qtd_nf": 0.32,
+   "preco_nf": 718.6875,
+   "nfe": "146574",
+   "un_prt": "kg",
+   "conv": {
+    "tipo": "kg"
+   },
+   "item_prt": "2.23.5",
+   "preco": {
+    "tipo": "pq",
+    "valor": 158.3208
+   },
+   "obs": "OK – romaneio 2.23.5 (parafusaria ASTM em kg); preço da PQ contratual; peso na aba Memória de Peso (peso líquido da NF); PRT r2 prevê 80 kg (65,56 kg já na NF 5062)",
+   "item_rom": 3,
+   "item_rom_pq": "2.23.5",
+   "desc_rom": "ESTOJO A193 B7 UNC 3/4-10 X 3-1/2' (89MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "qtd_rom": 0.32,
+   "un_rom": "CT",
+   "obs_rom": "0.32 CT = 32 pç"
+  },
+  {
+   "ref": "P4",
+   "cod_nf": "50759",
+   "desc": "ESTOJO A193 B7 UNC 3/4-10 X 3-3/4' (95MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "ncm": "73181500",
+   "cfop": "6101",
+   "un_nf": "CT",
+   "qtd_nf": 0.48,
+   "preco_nf": 739.4375,
+   "nfe": "146574",
+   "un_prt": "kg",
+   "conv": {
+    "tipo": "kg"
+   },
+   "item_prt": "2.23.5",
+   "preco": {
+    "tipo": "pq",
+    "valor": 158.3208
+   },
+   "obs": "OK – romaneio 2.23.5 (parafusaria ASTM em kg); preço da PQ contratual; peso na aba Memória de Peso (peso líquido da NF); PRT r2 prevê 80 kg (65,56 kg já na NF 5062)",
+   "item_rom": 4,
+   "item_rom_pq": "2.23.5",
+   "desc_rom": "ESTOJO A193 B7 UNC 3/4-10 X 3-3/4' (95MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "qtd_rom": 0.48,
+   "un_rom": "CT",
+   "obs_rom": "0.48 CT = 48 pç"
+  },
+  {
+   "ref": "P5",
+   "cod_nf": "50772",
+   "desc": "ESTOJO A193 B7 UNC 3/4-10 X 7' (178MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "ncm": "73181500",
+   "cfop": "6101",
+   "un_nf": "CT",
+   "qtd_nf": 0.16,
+   "preco_nf": 1030.1875,
+   "nfe": "146574",
+   "un_prt": "kg",
+   "conv": {
+    "tipo": "kg"
+   },
+   "item_prt": "2.23.5",
+   "preco": {
+    "tipo": "pq",
+    "valor": 158.3208
+   },
+   "obs": "OK – romaneio 2.23.5 (parafusaria ASTM em kg); preço da PQ contratual; peso na aba Memória de Peso (peso líquido da NF); PRT r2 prevê 80 kg (65,56 kg já na NF 5062)",
+   "item_rom": 5,
+   "item_rom_pq": "2.23.5",
+   "desc_rom": "ESTOJO A193 B7 UNC 3/4-10 X 7' (178MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "qtd_rom": 0.16,
+   "un_rom": "CT",
+   "obs_rom": "0.16 CT = 16 pç"
+  },
+  {
+   "ref": "P6",
+   "cod_nf": "50802",
+   "desc": "ESTOJO A193 B7 UNC 7/8-9 X 4-1/4' (108MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "ncm": "73181500",
+   "cfop": "6101",
+   "un_nf": "CT",
+   "qtd_nf": 1.92,
+   "preco_nf": 1126.03125,
+   "nfe": "146574",
+   "un_prt": "kg",
+   "conv": {
+    "tipo": "kg"
+   },
+   "item_prt": "2.23.9",
+   "preco": {
+    "tipo": "pq",
+    "valor": 163.3203
+   },
+   "obs": "OK – romaneio 2.23.9 (parafusaria ASTM em kg); preço da PQ contratual; peso na aba Memória de Peso (peso líquido da NF); PRT r2 prevê 200 kg",
+   "item_rom": 6,
+   "item_rom_pq": "2.23.9",
+   "desc_rom": "ESTOJO A193 B7 UNC 7/8-9 X 4-1/4' (108MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "qtd_rom": 1.92,
+   "un_rom": "CT",
+   "obs_rom": "1.92 CT = 192 pç"
+  },
+  {
+   "ref": "P7",
+   "cod_nf": "50804",
+   "desc": "ESTOJO A193 B7 UNC 7/8-9 X 4-3/4' (121MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "ncm": "73181500",
+   "cfop": "6101",
+   "un_nf": "CT",
+   "qtd_nf": 0.12,
+   "preco_nf": 1189.416667,
+   "nfe": "146574",
+   "un_prt": "kg",
+   "conv": {
+    "tipo": "kg"
+   },
+   "item_prt": "2.23.9",
+   "preco": {
+    "tipo": "pq",
+    "valor": 163.3203
+   },
+   "obs": "OK – romaneio 2.23.9 (parafusaria ASTM em kg); preço da PQ contratual; peso na aba Memória de Peso (peso líquido da NF); PRT r2 prevê 200 kg",
+   "item_rom": 7,
+   "item_rom_pq": "2.23.9",
+   "desc_rom": "ESTOJO A193 B7 UNC 7/8-9 X 4-3/4' (121MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "qtd_rom": 0.12,
+   "un_rom": "CT",
+   "obs_rom": "0.12 CT = 12 pç"
+  },
+  {
+   "ref": "P8",
+   "cod_nf": "50825",
+   "desc": "ESTOJO A193 B7 UNC 7/8-9 X 10' (254MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "ncm": "73181500",
+   "cfop": "6101",
+   "un_nf": "CT",
+   "qtd_nf": 0.24,
+   "preco_nf": 1864.166667,
+   "nfe": "146574",
+   "un_prt": "kg",
+   "conv": {
+    "tipo": "kg"
+   },
+   "item_prt": "2.23.9",
+   "preco": {
+    "tipo": "pq",
+    "valor": 163.3203
+   },
+   "obs": "OK – romaneio 2.23.9 (parafusaria ASTM em kg); preço da PQ contratual; peso na aba Memória de Peso (peso líquido da NF); PRT r2 prevê 200 kg",
+   "item_rom": 8,
+   "item_rom_pq": "2.23.9",
+   "desc_rom": "ESTOJO A193 B7 UNC 7/8-9 X 10' (254MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "qtd_rom": 0.24,
+   "un_rom": "CT",
+   "obs_rom": "0.24 CT = 24 pç"
+  },
+  {
+   "ref": "P9",
+   "cod_nf": "50808",
+   "desc": "ESTOJO A193 B7 UNC 7/8-9 X 5-3/4' (146MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "ncm": "73181500",
+   "cfop": "6101",
+   "un_nf": "CT",
+   "qtd_nf": 0.24,
+   "preco_nf": 1303.666667,
+   "nfe": "146574",
+   "un_prt": "kg",
+   "conv": {
+    "tipo": "kg"
+   },
+   "item_prt": "2.23.9",
+   "preco": {
+    "tipo": "pq",
+    "valor": 163.3203
+   },
+   "obs": "OK – romaneio 2.23.9 (parafusaria ASTM em kg); preço da PQ contratual; peso na aba Memória de Peso (peso líquido da NF); PRT r2 prevê 200 kg",
+   "item_rom": 9,
+   "item_rom_pq": "2.23.9",
+   "desc_rom": "ESTOJO A193 B7 UNC 7/8-9 X 5-3/4' (146MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "qtd_rom": 0.24,
+   "un_rom": "CT",
+   "obs_rom": "0.24 CT = 24 pç"
+  },
+  {
+   "ref": "P10",
+   "cod_nf": "50815",
+   "desc": "ESTOJO A193 B7 UNC 7/8-9 X 7-1/2' (191MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "ncm": "73181500",
+   "cfop": "6101",
+   "un_nf": "CT",
+   "qtd_nf": 0.24,
+   "preco_nf": 1532.0,
+   "nfe": "146574",
+   "un_prt": "kg",
+   "conv": {
+    "tipo": "kg"
+   },
+   "item_prt": "2.23.9",
+   "preco": {
+    "tipo": "pq",
+    "valor": 163.3203
+   },
+   "obs": "OK – romaneio 2.23.9 (parafusaria ASTM em kg); preço da PQ contratual; peso na aba Memória de Peso (peso líquido da NF); PRT r2 prevê 200 kg",
+   "item_rom": 10,
+   "item_rom_pq": "2.23.9",
+   "desc_rom": "ESTOJO A193 B7 UNC 7/8-9 X 7-1/2' (191MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "qtd_rom": 0.24,
+   "un_rom": "CT",
+   "obs_rom": "0.24 CT = 24 pç"
+  },
+  {
+   "ref": "P11",
+   "cod_nf": "91660",
+   "desc": "HASTE QUIMICO PONTA LAPIS A193 GR.B7 UNC 1/2-13 X 180MM C/1 PO 2H E 1AR. F436 ZB + AMPOLA",
+   "ncm": "73181900",
+   "cfop": "6102",
+   "un_nf": "CT",
+   "qtd_nf": 0.5,
+   "preco_nf": 1698.68,
+   "nfe": "146693",
+   "un_prt": "kg",
+   "conv": {
+    "tipo": "kg"
+   },
+   "item_prt": "2.23.1",
+   "preco": {
+    "tipo": "pq",
+    "valor": 148.797
+   },
+   "obs": "Item 2.23.1 da PQ contratual (≤ 1/2\"), fora da PRT r2 – faturado no próprio item; INCLUIR NA REVISÃO DA PRT",
+   "item_rom": 11,
+   "item_rom_pq": "2.23.1",
+   "desc_rom": "HASTE QUIMICO PONTA LAPIS A193 GR.B7 UNC 1/2-13 X 180MM C/1 PO 2H E 1AR. F436 ZB + AMPOLA",
+   "qtd_rom": 0.5,
+   "un_rom": "CT",
+   "obs_rom": "0.5 CT = 50 pç"
+  },
+  {
+   "ref": "P12",
+   "cod_nf": "91666",
+   "desc": "HASTE QUIMICO PONTA LAPIS A193 GR.B7 UNC 5/8-11 X 220MM C/1 PO 2H E 1AR. F436 ZB + AMPOLA",
+   "ncm": "73181900",
+   "cfop": "6102",
+   "un_nf": "CT",
+   "qtd_nf": 1.0,
+   "preco_nf": 2609.25,
+   "nfe": "146693",
+   "un_prt": "kg",
+   "conv": {
+    "tipo": "kg"
+   },
+   "item_prt": "2.23.5",
+   "preco": {
+    "tipo": "pq",
+    "valor": 158.3208
+   },
+   "obs": "OK – romaneio 2.23.5 (parafusaria ASTM em kg); preço da PQ contratual; peso na aba Memória de Peso (peso líquido da NF); PRT r2 prevê 80 kg (65,56 kg já na NF 5062)",
+   "item_rom": 12,
+   "item_rom_pq": "2.23.5",
+   "desc_rom": "HASTE QUIMICO PONTA LAPIS A193 GR.B7 UNC 5/8-11 X 220MM C/1 PO 2H E 1AR. F436 ZB + AMPOLA",
+   "qtd_rom": 1.0,
+   "un_rom": "CT",
+   "obs_rom": "1 CT = 100 pç"
+  },
+  {
+   "ref": "P13",
+   "cod_nf": "91663",
+   "desc": "HASTE QUIMICO PONTA LAPIS A193 GR.B7 UNC 1/2-13 X 114MM C/1 PO 2H E 1AR. F436 ZB + AMPOLA",
+   "ncm": "73181900",
+   "cfop": "6102",
+   "un_nf": "CT",
+   "qtd_nf": 0.5,
+   "preco_nf": 1650.76,
+   "nfe": "146693",
+   "un_prt": "kg",
+   "conv": {
+    "tipo": "kg"
+   },
+   "item_prt": "2.23.1",
+   "preco": {
+    "tipo": "pq",
+    "valor": 148.797
+   },
+   "obs": "Item 2.23.1 da PQ contratual (≤ 1/2\"), fora da PRT r2 – faturado no próprio item; INCLUIR NA REVISÃO DA PRT",
+   "item_rom": 13,
+   "item_rom_pq": "2.23.1",
+   "desc_rom": "HASTE QUIMICO PONTA LAPIS A193 GR.B7 UNC 1/2-13 X 114MM C/1 PO 2H E 1AR. F436 ZB + AMPOLA",
+   "qtd_rom": 0.5,
+   "un_rom": "CT",
+   "obs_rom": "0.5 CT = 50 pç"
+  }
+ ],
+ "memoria": [
+  {
+   "ref": "P1",
+   "item_rom": 1,
+   "desc": "ESTOJO A193 B7 UNC 3/4-10 X 4-1/4' (108MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "item_pq": "2.23.5",
+   "material": "Aço liga A193 B7 / A194 2H / F436",
+   "dens": 7.85,
+   "d": [
+    17.399,
+    108,
+    31.75,
+    18.653,
+    37.306,
+    20.638
+   ],
+   "modelo": "Estojo: barra Ø d1 (primitivo) × d2 + 2 porca(s) pesada(s) (chave d3 × altura d4) + 2 arruela(s) F436 (Ø ext. d5, Ø int. d6, esp. 3,454)",
+   "vol": "PI()/4*H{r}^2*I{r}+2*((SQRT(3)/2*J{r}^2-PI()/4*H{r}^2)*K{r}+PI()/4*(L{r}^2-M{r}^2)*3.454)",
+   "pc": 100,
+   "grupo": "146574",
+   "peso_nf": 233.21,
+   "fonte": "Rosca 3/4-10 UNC (Ø primitivo ASME B1.1); porca pesada ASME B18.2.2; arruela ASTM F436 (esp. nominal 0,136\"). Peso ajustado ao peso líquido da NF 146574 (col. S)"
+  },
+  {
+   "ref": "P2",
+   "item_rom": 2,
+   "desc": "ESTOJO A193 B7 UNC 5/8-11 X 3-1/2' (89MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "item_pq": "2.23.5",
+   "material": "Aço liga A193 B7 / A194 2H / F436",
+   "dens": 7.85,
+   "d": [
+    14.376,
+    89,
+    26.988,
+    15.478,
+    33.338,
+    16.669
+   ],
+   "modelo": "Estojo: barra Ø d1 (primitivo) × d2 + 2 porca(s) pesada(s) (chave d3 × altura d4) + 2 arruela(s) F436 (Ø ext. d5, Ø int. d6, esp. 3,454)",
+   "vol": "PI()/4*H{r}^2*I{r}+2*((SQRT(3)/2*J{r}^2-PI()/4*H{r}^2)*K{r}+PI()/4*(L{r}^2-M{r}^2)*3.454)",
+   "pc": 100,
+   "grupo": "146574",
+   "peso_nf": 233.21,
+   "fonte": "Rosca 5/8-11 UNC (Ø primitivo ASME B1.1); porca pesada ASME B18.2.2; arruela ASTM F436 (esp. nominal 0,136\"). Peso ajustado ao peso líquido da NF 146574 (col. S)"
+  },
+  {
+   "ref": "P3",
+   "item_rom": 3,
+   "desc": "ESTOJO A193 B7 UNC 3/4-10 X 3-1/2' (89MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "item_pq": "2.23.5",
+   "material": "Aço liga A193 B7 / A194 2H / F436",
+   "dens": 7.85,
+   "d": [
+    17.399,
+    89,
+    31.75,
+    18.653,
+    37.306,
+    20.638
+   ],
+   "modelo": "Estojo: barra Ø d1 (primitivo) × d2 + 2 porca(s) pesada(s) (chave d3 × altura d4) + 2 arruela(s) F436 (Ø ext. d5, Ø int. d6, esp. 3,454)",
+   "vol": "PI()/4*H{r}^2*I{r}+2*((SQRT(3)/2*J{r}^2-PI()/4*H{r}^2)*K{r}+PI()/4*(L{r}^2-M{r}^2)*3.454)",
+   "pc": 100,
+   "grupo": "146574",
+   "peso_nf": 233.21,
+   "fonte": "Rosca 3/4-10 UNC (Ø primitivo ASME B1.1); porca pesada ASME B18.2.2; arruela ASTM F436 (esp. nominal 0,136\"). Peso ajustado ao peso líquido da NF 146574 (col. S)"
+  },
+  {
+   "ref": "P4",
+   "item_rom": 4,
+   "desc": "ESTOJO A193 B7 UNC 3/4-10 X 3-3/4' (95MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "item_pq": "2.23.5",
+   "material": "Aço liga A193 B7 / A194 2H / F436",
+   "dens": 7.85,
+   "d": [
+    17.399,
+    95,
+    31.75,
+    18.653,
+    37.306,
+    20.638
+   ],
+   "modelo": "Estojo: barra Ø d1 (primitivo) × d2 + 2 porca(s) pesada(s) (chave d3 × altura d4) + 2 arruela(s) F436 (Ø ext. d5, Ø int. d6, esp. 3,454)",
+   "vol": "PI()/4*H{r}^2*I{r}+2*((SQRT(3)/2*J{r}^2-PI()/4*H{r}^2)*K{r}+PI()/4*(L{r}^2-M{r}^2)*3.454)",
+   "pc": 100,
+   "grupo": "146574",
+   "peso_nf": 233.21,
+   "fonte": "Rosca 3/4-10 UNC (Ø primitivo ASME B1.1); porca pesada ASME B18.2.2; arruela ASTM F436 (esp. nominal 0,136\"). Peso ajustado ao peso líquido da NF 146574 (col. S)"
+  },
+  {
+   "ref": "P5",
+   "item_rom": 5,
+   "desc": "ESTOJO A193 B7 UNC 3/4-10 X 7' (178MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "item_pq": "2.23.5",
+   "material": "Aço liga A193 B7 / A194 2H / F436",
+   "dens": 7.85,
+   "d": [
+    17.399,
+    178,
+    31.75,
+    18.653,
+    37.306,
+    20.638
+   ],
+   "modelo": "Estojo: barra Ø d1 (primitivo) × d2 + 2 porca(s) pesada(s) (chave d3 × altura d4) + 2 arruela(s) F436 (Ø ext. d5, Ø int. d6, esp. 3,454)",
+   "vol": "PI()/4*H{r}^2*I{r}+2*((SQRT(3)/2*J{r}^2-PI()/4*H{r}^2)*K{r}+PI()/4*(L{r}^2-M{r}^2)*3.454)",
+   "pc": 100,
+   "grupo": "146574",
+   "peso_nf": 233.21,
+   "fonte": "Rosca 3/4-10 UNC (Ø primitivo ASME B1.1); porca pesada ASME B18.2.2; arruela ASTM F436 (esp. nominal 0,136\"). Peso ajustado ao peso líquido da NF 146574 (col. S)"
+  },
+  {
+   "ref": "P6",
+   "item_rom": 6,
+   "desc": "ESTOJO A193 B7 UNC 7/8-9 X 4-1/4' (108MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "item_pq": "2.23.9",
+   "material": "Aço liga A193 B7 / A194 2H / F436",
+   "dens": 7.85,
+   "d": [
+    20.391,
+    108,
+    36.513,
+    21.828,
+    44.45,
+    23.813
+   ],
+   "modelo": "Estojo: barra Ø d1 (primitivo) × d2 + 2 porca(s) pesada(s) (chave d3 × altura d4) + 2 arruela(s) F436 (Ø ext. d5, Ø int. d6, esp. 3,454)",
+   "vol": "PI()/4*H{r}^2*I{r}+2*((SQRT(3)/2*J{r}^2-PI()/4*H{r}^2)*K{r}+PI()/4*(L{r}^2-M{r}^2)*3.454)",
+   "pc": 100,
+   "grupo": "146574",
+   "peso_nf": 233.21,
+   "fonte": "Rosca 7/8-9 UNC (Ø primitivo ASME B1.1); porca pesada ASME B18.2.2; arruela ASTM F436 (esp. nominal 0,136\"). Peso ajustado ao peso líquido da NF 146574 (col. S)"
+  },
+  {
+   "ref": "P7",
+   "item_rom": 7,
+   "desc": "ESTOJO A193 B7 UNC 7/8-9 X 4-3/4' (121MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "item_pq": "2.23.9",
+   "material": "Aço liga A193 B7 / A194 2H / F436",
+   "dens": 7.85,
+   "d": [
+    20.391,
+    121,
+    36.513,
+    21.828,
+    44.45,
+    23.813
+   ],
+   "modelo": "Estojo: barra Ø d1 (primitivo) × d2 + 2 porca(s) pesada(s) (chave d3 × altura d4) + 2 arruela(s) F436 (Ø ext. d5, Ø int. d6, esp. 3,454)",
+   "vol": "PI()/4*H{r}^2*I{r}+2*((SQRT(3)/2*J{r}^2-PI()/4*H{r}^2)*K{r}+PI()/4*(L{r}^2-M{r}^2)*3.454)",
+   "pc": 100,
+   "grupo": "146574",
+   "peso_nf": 233.21,
+   "fonte": "Rosca 7/8-9 UNC (Ø primitivo ASME B1.1); porca pesada ASME B18.2.2; arruela ASTM F436 (esp. nominal 0,136\"). Peso ajustado ao peso líquido da NF 146574 (col. S)"
+  },
+  {
+   "ref": "P8",
+   "item_rom": 8,
+   "desc": "ESTOJO A193 B7 UNC 7/8-9 X 10' (254MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "item_pq": "2.23.9",
+   "material": "Aço liga A193 B7 / A194 2H / F436",
+   "dens": 7.85,
+   "d": [
+    20.391,
+    254,
+    36.513,
+    21.828,
+    44.45,
+    23.813
+   ],
+   "modelo": "Estojo: barra Ø d1 (primitivo) × d2 + 2 porca(s) pesada(s) (chave d3 × altura d4) + 2 arruela(s) F436 (Ø ext. d5, Ø int. d6, esp. 3,454)",
+   "vol": "PI()/4*H{r}^2*I{r}+2*((SQRT(3)/2*J{r}^2-PI()/4*H{r}^2)*K{r}+PI()/4*(L{r}^2-M{r}^2)*3.454)",
+   "pc": 100,
+   "grupo": "146574",
+   "peso_nf": 233.21,
+   "fonte": "Rosca 7/8-9 UNC (Ø primitivo ASME B1.1); porca pesada ASME B18.2.2; arruela ASTM F436 (esp. nominal 0,136\"). Peso ajustado ao peso líquido da NF 146574 (col. S)"
+  },
+  {
+   "ref": "P9",
+   "item_rom": 9,
+   "desc": "ESTOJO A193 B7 UNC 7/8-9 X 5-3/4' (146MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "item_pq": "2.23.9",
+   "material": "Aço liga A193 B7 / A194 2H / F436",
+   "dens": 7.85,
+   "d": [
+    20.391,
+    146,
+    36.513,
+    21.828,
+    44.45,
+    23.813
+   ],
+   "modelo": "Estojo: barra Ø d1 (primitivo) × d2 + 2 porca(s) pesada(s) (chave d3 × altura d4) + 2 arruela(s) F436 (Ø ext. d5, Ø int. d6, esp. 3,454)",
+   "vol": "PI()/4*H{r}^2*I{r}+2*((SQRT(3)/2*J{r}^2-PI()/4*H{r}^2)*K{r}+PI()/4*(L{r}^2-M{r}^2)*3.454)",
+   "pc": 100,
+   "grupo": "146574",
+   "peso_nf": 233.21,
+   "fonte": "Rosca 7/8-9 UNC (Ø primitivo ASME B1.1); porca pesada ASME B18.2.2; arruela ASTM F436 (esp. nominal 0,136\"). Peso ajustado ao peso líquido da NF 146574 (col. S)"
+  },
+  {
+   "ref": "P10",
+   "item_rom": 10,
+   "desc": "ESTOJO A193 B7 UNC 7/8-9 X 7-1/2' (191MM) C/2 POR. A194 2H E 2ARR F436 EN",
+   "item_pq": "2.23.9",
+   "material": "Aço liga A193 B7 / A194 2H / F436",
+   "dens": 7.85,
+   "d": [
+    20.391,
+    191,
+    36.513,
+    21.828,
+    44.45,
+    23.813
+   ],
+   "modelo": "Estojo: barra Ø d1 (primitivo) × d2 + 2 porca(s) pesada(s) (chave d3 × altura d4) + 2 arruela(s) F436 (Ø ext. d5, Ø int. d6, esp. 3,454)",
+   "vol": "PI()/4*H{r}^2*I{r}+2*((SQRT(3)/2*J{r}^2-PI()/4*H{r}^2)*K{r}+PI()/4*(L{r}^2-M{r}^2)*3.454)",
+   "pc": 100,
+   "grupo": "146574",
+   "peso_nf": 233.21,
+   "fonte": "Rosca 7/8-9 UNC (Ø primitivo ASME B1.1); porca pesada ASME B18.2.2; arruela ASTM F436 (esp. nominal 0,136\"). Peso ajustado ao peso líquido da NF 146574 (col. S)"
+  },
+  {
+   "ref": "P11",
+   "item_rom": 11,
+   "desc": "HASTE QUIMICO PONTA LAPIS A193 GR.B7 UNC 1/2-13 X 180MM C/1 PO 2H E 1AR. F436 ZB + AMPOLA",
+   "item_pq": "2.23.1",
+   "material": "Aço liga A193 B7 / A194 2H / F436",
+   "dens": 7.85,
+   "d": [
+    11.43,
+    180,
+    22.225,
+    12.303,
+    26.988,
+    13.494
+   ],
+   "modelo": "Haste: barra Ø d1 (primitivo) × d2 + 1 porca(s) pesada(s) (chave d3 × altura d4) + 1 arruela(s) F436 (Ø ext. d5, Ø int. d6, esp. 3,454)",
+   "vol": "PI()/4*H{r}^2*I{r}+1*((SQRT(3)/2*J{r}^2-PI()/4*H{r}^2)*K{r}+PI()/4*(L{r}^2-M{r}^2)*3.454)",
+   "pc": 100,
+   "grupo": "146693",
+   "peso_nf": 48.755,
+   "fonte": "Rosca 1/2-13 UNC (Ø primitivo ASME B1.1); porca pesada ASME B18.2.2; arruela ASTM F436 (esp. nominal 0,136\"). Peso ajustado ao peso líquido da NF 146693 (col. S) – inclui a ampola"
+  },
+  {
+   "ref": "P12",
+   "item_rom": 12,
+   "desc": "HASTE QUIMICO PONTA LAPIS A193 GR.B7 UNC 5/8-11 X 220MM C/1 PO 2H E 1AR. F436 ZB + AMPOLA",
+   "item_pq": "2.23.5",
+   "material": "Aço liga A193 B7 / A194 2H / F436",
+   "dens": 7.85,
+   "d": [
+    14.376,
+    220,
+    26.988,
+    15.478,
+    33.338,
+    16.669
+   ],
+   "modelo": "Haste: barra Ø d1 (primitivo) × d2 + 1 porca(s) pesada(s) (chave d3 × altura d4) + 1 arruela(s) F436 (Ø ext. d5, Ø int. d6, esp. 3,454)",
+   "vol": "PI()/4*H{r}^2*I{r}+1*((SQRT(3)/2*J{r}^2-PI()/4*H{r}^2)*K{r}+PI()/4*(L{r}^2-M{r}^2)*3.454)",
+   "pc": 100,
+   "grupo": "146693",
+   "peso_nf": 48.755,
+   "fonte": "Rosca 5/8-11 UNC (Ø primitivo ASME B1.1); porca pesada ASME B18.2.2; arruela ASTM F436 (esp. nominal 0,136\"). Peso ajustado ao peso líquido da NF 146693 (col. S) – inclui a ampola"
+  },
+  {
+   "ref": "P13",
+   "item_rom": 13,
+   "desc": "HASTE QUIMICO PONTA LAPIS A193 GR.B7 UNC 1/2-13 X 114MM C/1 PO 2H E 1AR. F436 ZB + AMPOLA",
+   "item_pq": "2.23.1",
+   "material": "Aço liga A193 B7 / A194 2H / F436",
+   "dens": 7.85,
+   "d": [
+    11.43,
+    114,
+    22.225,
+    12.303,
+    26.988,
+    13.494
+   ],
+   "modelo": "Haste: barra Ø d1 (primitivo) × d2 + 1 porca(s) pesada(s) (chave d3 × altura d4) + 1 arruela(s) F436 (Ø ext. d5, Ø int. d6, esp. 3,454)",
+   "vol": "PI()/4*H{r}^2*I{r}+1*((SQRT(3)/2*J{r}^2-PI()/4*H{r}^2)*K{r}+PI()/4*(L{r}^2-M{r}^2)*3.454)",
+   "pc": 100,
+   "grupo": "146693",
+   "peso_nf": 48.755,
+   "fonte": "Rosca 1/2-13 UNC (Ø primitivo ASME B1.1); porca pesada ASME B18.2.2; arruela ASTM F436 (esp. nominal 0,136\"). Peso ajustado ao peso líquido da NF 146693 (col. S) – inclui a ampola"
+  }
+ ],
+ "nf_titulo": "NF-e 146.574 e NF-e 146.693 (ALF Indústria e Comércio de Fixadores) – itens de revenda – Romaneio 2026-5112 / PRT-5019",
+ "nf_subtitulo": "Preços de compra conforme DANFEs (11 e 12/11/2026), por cento (CT = 100 pç), com IPI 6,5% no custo",
+ "nf_total_texto": "Valor total informado nas NFs (4.512,45 + 4.283,97):",
+ "nf_total": 8796.42,
+ "premissas_nf": [
+  "146.574 | 146.693 (ALF) – Série 1",
+  "11/11/2026 | 12/11/2026",
+  "ALF INDÚSTRIA E COMÉRCIO DE FIXADORES",
+  "10.967.516/0001-63",
+  "GSV MONTAGENS INDUSTRIAIS LTDA – CNPJ 11.225.183/0001-60",
+  "7535 (146.574) | 7524 (146.693)",
+  "146.574: 25/11 (2.393,93) e 09/12/26 (2.118,52) | 146.693: 26/11 (2.272,72) e 10/12/26 (2.011,25)"
+ ],
+ "cadastro_notas": [
+  "Revenda: preço de venda = preço unitário da PQ contratual (PRT-5019 r2) por kg – itens 2.23.1, 2.23.5 e 2.23.9 conforme o romaneio.",
+  "Peso: peso líquido declarado nas NFs de compra (233,210 kg e 48,755 kg), repartido por linha na proporção do peso desenhado (aba Memória de Peso). Col. M = kg por cento (CT).",
+  "2.23.1 (hastes 1/2\") é item da PQ fora da PRT r2 e o 2.23.5 passa da quantidade da r2 – revisar a PRT."
+ ],
+ "fat_notas": [
+  "Revenda: preço un. de venda = preço da PQ contratual (PRT-5019 r2), em kg. Quantidade em kg pela aba Memória de Peso.",
+  "IPI é calculado por fora sobre o valor do produto e somado no TOTAL NF. Venda a consumidor final (uso/consumo): a base do ICMS inclui o IPI – validar com a contabilidade.",
+  "Romaneio 2026-5112 (13 itens: 416 estojos e 200 hastes de chumbador químico) – NFs de compra 146.574 e 146.693 (ALF)."
+ ],
+ "memoria_notas": [
+  "Peso teórico desenhado × fator de ajuste = peso líquido declarado na NF de compra (decisão da Maraísa, 17/11/2026).",
+  "O teórico fica ≈ 6% acima do real porque a barra roscada é desenhada no Ø primitivo e os chanfros das porcas não são descontados.",
+  "Hastes de chumbador químico: o peso líquido da NF 146.693 inclui a ampola de resina."
+ ]
+}
