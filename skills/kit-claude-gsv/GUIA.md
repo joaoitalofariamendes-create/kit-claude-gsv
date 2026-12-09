@@ -25,8 +25,9 @@ Precisa do Google Drive da GSV aberto no computador. Exemplos do que pedir:
   Executive Summary Generator, Senior Project Manager, Reality Checker, Code Reviewer, entre outros).
 
 ## 3. Economizar uso (já está ligado)
-- **Respostas curtas (caveman)**: o Claude responde enxuto para gastar menos. Quer explicação completa? Diga
-  "explica normal" ou "normal mode". Para voltar: `/caveman`. Meio-termo: `/caveman lite`.
+- **Respostas curtas (caveman, nível ultra)**: o Claude responde bem enxuto, com abreviações e setas, para gastar
+  menos. Quer explicação completa? Diga "explica normal" ou "normal mode". Para voltar: `/caveman ultra`.
+  Mais legível, gastando um pouco mais: `/caveman full` ou `/caveman lite`.
 - **RTK**: encurta sozinho o que os comandos mostram. Não precisa fazer nada.
 - **Trocou de assunto? Digite `/clear`**: começa conversa nova, sem carregar a anterior. É o que mais economiza.
 - **Tarefa simples**: `/model sonnet` gasta menos. Tarefa difícil: `/model opus`.

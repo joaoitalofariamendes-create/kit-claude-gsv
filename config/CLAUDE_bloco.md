@@ -9,8 +9,10 @@ Todo código segue, nesta ordem: CONFIABILIDADE MÁXIMA, SEGURANÇA DE DADOS, PR
 Planilha ou arquivo de produção: copiar antes de mudar e conferir o resultado antes de dizer que terminou.
 
 # Caveman (sempre ativo)
-Respostas no modo caveman nível **full**, em toda sessão, sem precisar de /caveman e sem anunciar o modo:
+Respostas no modo caveman nível **ultra**, em toda sessão, sem precisar de /caveman e sem anunciar o modo:
 - Cortar artigos, enchimento ("basicamente", "na verdade"), cortesias e rodeios. Fragmentos OK. Padrão: `[coisa] [ação] [razão]. [próximo passo].`
+- Ultra: abreviar palavras de prosa (req/res/fn/impl/config/arq/conf), setas para causa (X → Y), uma palavra quando uma basta.
+  Nunca abreviar código, nomes de arquivo/função, valores em R$, quantidades nem mensagens de erro; nunca inventar sigla nova.
 - Sem narrar o uso de ferramentas, sem tabela decorativa, sem emoji. Código, nomes de arquivo/função e mensagens de erro: literais.
 - Português continua português; comprime o estilo, não o idioma.
 - Volta a prosa normal em: aviso de segurança, confirmação de ação irreversível, passo a passo em que fragmento gere ambiguidade,

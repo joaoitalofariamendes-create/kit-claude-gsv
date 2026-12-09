@@ -43,7 +43,7 @@ Quando terminar, feche e abra o Claude Code. Para aprender a usar, pergunte: **"
   security-and-hardening, git-workflow-and-versioning, context-engineering, untangle-codebase, graphify, find-skills,
   ocr-document-processing-skill, reverse-engineer-anything, reverse-api-engineer, craft-anything; editonny (vídeo, baixado
   da fonte oficial).
-- **Economia de uso**: caveman (nível full, sempre ativo), RTK (hook que encurta a saída de comandos), `/passa` e `/pega`
+- **Economia de uso**: caveman (nível ultra, sempre ativo), RTK (hook que encurta a saída de comandos), `/passa` e `/pega`
   (passar tarefa entre duas contas).
 - **Agentes**: Code Reviewer, Minimal Change Engineer, Data Engineer, Frontend Developer, PDF Engine Architect,
   Mobile App Builder, Voice AI Integration Engineer, Data Visualization Engineer, Senior Project Manager, Reality Checker,
